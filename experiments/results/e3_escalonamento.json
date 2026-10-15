@@ -1,0 +1,52 @@
+{
+  "experimento": "E3_escalonamento",
+  "python": "3.12.10",
+  "resultados": {
+    "curvas": {
+      "aca110": [],
+      "aleatoria": [],
+      "contagem": [],
+      "descendente_g1": [
+        {
+          "bits": 4,
+          "grau": 1,
+          "monomios": 5,
+          "n": 4,
+          "t_sintese_ms": 0.0
+        },
+        {
+          "bits": 5,
+          "grau": 1,
+          "monomios": 6,
+          "n": 5,
+          "t_sintese_ms": 55.056095123291016
+        },
+        {
+          "bits": 6,
+          "grau": 1,
+          "monomios": 7,
+          "n": 6,
+          "t_sintese_ms": 391.88385009765625
+        }
+      ],
+      "votacao": [
+        {
+          "bits": 10,
+          "grau": 2,
+          "monomios": 16,
+          "n": 5,
+          "t_sintese_ms": 74.95760917663574
+        }
+      ]
+    },
+    "expoentes": {
+      "descendente_g1": {
+        "expoente_monomios_vs_n": 1.0,
+        "n_pontos": 3
+      }
+    }
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:18:24+00:00",
+  "versao": "1.0.0"
+}

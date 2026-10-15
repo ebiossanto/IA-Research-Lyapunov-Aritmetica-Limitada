@@ -1,0 +1,36 @@
+{
+  "experimento": "INDICE_ARTEFATOS",
+  "python": "3.12.10",
+  "resultados": {
+    "artefatos": [
+      {
+        "arquivo": "e1_inventario.json",
+        "bytes": 3866,
+        "sha256": "49e06f3b61623275ad23ba6907d1b823080f25116375b14db57e8c4c54ad8d74"
+      },
+      {
+        "arquivo": "e2_sintese.json",
+        "bytes": 3254,
+        "sha256": "b1f6a7c5a95c5a60c126252b019554e340c5a09dcad691be868006a4e7106aab"
+      },
+      {
+        "arquivo": "e3_escalonamento.json",
+        "bytes": 1083,
+        "sha256": "731388ce4eec429c0b496306efcdc6441c8e3d5eb9d52ae2f6474bc87b15c919"
+      },
+      {
+        "arquivo": "e4_verificar_vs_buscar.json",
+        "bytes": 1284,
+        "sha256": "2ac985bcf3cb4f65583c780cb490dac7729fbd94244097ac1022d5e4f8af43c3"
+      },
+      {
+        "arquivo": "e5_ponte_H1.json",
+        "bytes": 6487,
+        "sha256": "96d1296feb0a4e0883070147d7c9c8edab3ec7e153875b5cb0791460607d1003"
+      }
+    ]
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:19:45+00:00",
+  "versao": "1.0.0"
+}

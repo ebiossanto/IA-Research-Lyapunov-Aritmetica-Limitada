@@ -1,0 +1,45 @@
+{
+  "experimento": "E4_verificar_vs_buscar",
+  "python": "3.12.10",
+  "resultados": {
+    "leitura": "Separar busca de verificação é o ponto Etapa A2: verificar um certificado deve ser polinomial; buscá-lo pode ser caro. A razão mede exatamente esse abismo.",
+    "linhas": [
+      {
+        "familia": "descendente_g1",
+        "grau": 1,
+        "n": 4,
+        "razao_buscar_sobre_verificar": null,
+        "t_sintese_ms": 23.597240447998047,
+        "t_verificacao_ms": 0.0
+      },
+      {
+        "familia": "descendente_g1",
+        "grau": 1,
+        "n": 5,
+        "razao_buscar_sobre_verificar": null,
+        "t_sintese_ms": 67.30937957763672,
+        "t_verificacao_ms": 0.0
+      },
+      {
+        "familia": "descendente_g1",
+        "grau": 1,
+        "n": 6,
+        "razao_buscar_sobre_verificar": null,
+        "t_sintese_ms": 415.5771732330322,
+        "t_verificacao_ms": 0.0
+      },
+      {
+        "familia": "votacao",
+        "grau": 2,
+        "n": 5,
+        "razao_buscar_sobre_verificar": null,
+        "t_sintese_ms": 56.497812271118164,
+        "t_verificacao_ms": 0.0
+      }
+    ],
+    "razao_media": null
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:19:04+00:00",
+  "versao": "1.0.0"
+}

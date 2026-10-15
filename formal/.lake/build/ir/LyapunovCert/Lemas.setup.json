@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "LyapunovCert",
+ "options": {},
+ "name": "LyapunovCert.Lemas",
+ "isModule": false,
+ "importArts":
+ {"LyapunovCert.Basic":
+  [["C:\\IC-Lyapunov\\formal\\.lake\\build\\lib\\lean\\LyapunovCert\\Basic.olean"]]},
+ "dynlibs": []}

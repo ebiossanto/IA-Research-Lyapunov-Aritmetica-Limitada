@@ -1,0 +1,13 @@
+{"plugins": [],
+ "package": "LyapunovCert",
+ "options": {},
+ "name": "Raiz",
+ "isModule": false,
+ "importArts":
+ {"LyapunovCert.Verificador":
+  [["C:\\IC-Lyapunov\\formal\\.lake\\build\\lib\\lean\\LyapunovCert\\Verificador.olean"]],
+  "LyapunovCert.Lemas":
+  [["C:\\IC-Lyapunov\\formal\\.lake\\build\\lib\\lean\\LyapunovCert\\Lemas.olean"]],
+  "LyapunovCert.Basic":
+  [["C:\\IC-Lyapunov\\formal\\.lake\\build\\lib\\lean\\LyapunovCert\\Basic.olean"]]},
+ "dynlibs": []}

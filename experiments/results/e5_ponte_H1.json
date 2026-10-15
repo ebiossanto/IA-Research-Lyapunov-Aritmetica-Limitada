@@ -1,0 +1,256 @@
+{
+  "experimento": "E5_ponte_H1",
+  "python": "3.12.10",
+  "resultados": {
+    "correlacao_bits_cert_vs_prova": 0.0749601885190052,
+    "correlacao_clausulas_vs_prova": 0.9934118336312933,
+    "correlacao_grau_vs_prova": -0.2009657830132675,
+    "crescimento_por_familia": {
+      "descendente_g1": {
+        "expoente_prova_vs_N": 1116.8333333333333,
+        "pontos": [
+          [
+            2,
+            519
+          ],
+          [
+            3,
+            781
+          ],
+          [
+            4,
+            1046
+          ],
+          [
+            2,
+            1579
+          ],
+          [
+            3,
+            2372
+          ],
+          [
+            4,
+            3168
+          ],
+          [
+            2,
+            4573
+          ],
+          [
+            3,
+            6864
+          ],
+          [
+            4,
+            9158
+          ]
+        ]
+      },
+      "votacao": {
+        "expoente_prova_vs_N": 683.0,
+        "pontos": [
+          [
+            2,
+            1501
+          ],
+          [
+            3,
+            2157
+          ],
+          [
+            4,
+            2867
+          ]
+        ]
+      }
+    },
+    "leitura": "H1: certificados de Lyapunov de grau d induzem refutações de tamanho controlado por função polinomial de d. Medimos o expoente da prova DRAT em N (proxy do tamanho da instância). Expoente ≈ 1 indica crescimento linear — consistente com a cota polinomial de H1. Correlação forte com o nº de cláusulas indica que a prova é dominada pela expansão explícita da órbita.",
+    "linhas": [
+      {
+        "N": 2,
+        "bits_certificado": 4,
+        "clausulas_cnf": 153,
+        "drat_adicoes": 209,
+        "drat_delecoes": 310,
+        "drat_linhas": 519,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 4,
+        "sat": "UNSAT",
+        "tempo_s": 0.03924155235290527,
+        "variaveis_cnf": 16
+      },
+      {
+        "N": 3,
+        "bits_certificado": 4,
+        "clausulas_cnf": 217,
+        "drat_adicoes": 313,
+        "drat_delecoes": 468,
+        "drat_linhas": 781,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 4,
+        "sat": "UNSAT",
+        "tempo_s": 0.0186312198638916,
+        "variaveis_cnf": 20
+      },
+      {
+        "N": 4,
+        "bits_certificado": 4,
+        "clausulas_cnf": 298,
+        "drat_adicoes": 418,
+        "drat_delecoes": 628,
+        "drat_linhas": 1046,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 4,
+        "sat": "UNSAT",
+        "tempo_s": 0.03125190734863281,
+        "variaveis_cnf": 28
+      },
+      {
+        "N": 2,
+        "bits_certificado": 5,
+        "clausulas_cnf": 351,
+        "drat_adicoes": 649,
+        "drat_delecoes": 930,
+        "drat_linhas": 1579,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.019133806228637695,
+        "variaveis_cnf": 20
+      },
+      {
+        "N": 3,
+        "bits_certificado": 5,
+        "clausulas_cnf": 511,
+        "drat_adicoes": 973,
+        "drat_delecoes": 1399,
+        "drat_linhas": 2372,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.021715402603149414,
+        "variaveis_cnf": 25
+      },
+      {
+        "N": 4,
+        "bits_certificado": 5,
+        "clausulas_cnf": 692,
+        "drat_adicoes": 1298,
+        "drat_delecoes": 1870,
+        "drat_linhas": 3168,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.031252145767211914,
+        "variaveis_cnf": 35
+      },
+      {
+        "N": 2,
+        "bits_certificado": 6,
+        "clausulas_cnf": 805,
+        "drat_adicoes": 1929,
+        "drat_delecoes": 2644,
+        "drat_linhas": 4573,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 6,
+        "sat": "UNSAT",
+        "tempo_s": 0.024001121520996094,
+        "variaveis_cnf": 24
+      },
+      {
+        "N": 3,
+        "bits_certificado": 6,
+        "clausulas_cnf": 1189,
+        "drat_adicoes": 2893,
+        "drat_delecoes": 3971,
+        "drat_linhas": 6864,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 6,
+        "sat": "UNSAT",
+        "tempo_s": 0.03236722946166992,
+        "variaveis_cnf": 30
+      },
+      {
+        "N": 4,
+        "bits_certificado": 6,
+        "clausulas_cnf": 1598,
+        "drat_adicoes": 3858,
+        "drat_delecoes": 5300,
+        "drat_linhas": 9158,
+        "erro": null,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "n": 6,
+        "sat": "UNSAT",
+        "tempo_s": 0.046875953674316406,
+        "variaveis_cnf": 42
+      },
+      {
+        "N": 2,
+        "bits_certificado": 10,
+        "clausulas_cnf": 351,
+        "drat_adicoes": 622,
+        "drat_delecoes": 879,
+        "drat_linhas": 1501,
+        "erro": null,
+        "familia": "votacao",
+        "grau_lyapunov": 2,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.015628814697265625,
+        "variaveis_cnf": 20
+      },
+      {
+        "N": 3,
+        "bits_certificado": 10,
+        "clausulas_cnf": 511,
+        "drat_adicoes": 887,
+        "drat_delecoes": 1270,
+        "drat_linhas": 2157,
+        "erro": null,
+        "familia": "votacao",
+        "grau_lyapunov": 2,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.02867722511291504,
+        "variaveis_cnf": 25
+      },
+      {
+        "N": 4,
+        "bits_certificado": 10,
+        "clausulas_cnf": 692,
+        "drat_adicoes": 1179,
+        "drat_delecoes": 1688,
+        "drat_linhas": 2867,
+        "erro": null,
+        "familia": "votacao",
+        "grau_lyapunov": 2,
+        "n": 5,
+        "sat": "UNSAT",
+        "tempo_s": 0.031249284744262695,
+        "variaveis_cnf": 35
+      }
+    ],
+    "n_pontos": 12
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:19:45+00:00",
+  "versao": "1.0.0"
+}

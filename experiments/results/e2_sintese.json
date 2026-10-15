@@ -1,0 +1,126 @@
+{
+  "experimento": "E2_sintese",
+  "python": "3.12.10",
+  "resultados": {
+    "dmax": 3,
+    "linhas": [
+      {
+        "bits_coeficientes": 4,
+        "familia": "descendente_g1",
+        "grau_min": 1,
+        "n": 4,
+        "n_monomios_nao_nulos": 4,
+        "n_monomios_template": 5,
+        "tamanho_certificado_bits": 12,
+        "tempo_sintese_ms": 0.0,
+        "tempo_verificacao_ms": 0.0,
+        "verificador_ok": true
+      },
+      {
+        "bits_coeficientes": 5,
+        "familia": "descendente_g1",
+        "grau_min": 1,
+        "n": 5,
+        "n_monomios_nao_nulos": 5,
+        "n_monomios_template": 6,
+        "tamanho_certificado_bits": 15,
+        "tempo_sintese_ms": 60.22453308105469,
+        "tempo_verificacao_ms": 0.0,
+        "verificador_ok": true
+      },
+      {
+        "bits_coeficientes": 6,
+        "familia": "descendente_g1",
+        "grau_min": 1,
+        "n": 6,
+        "n_monomios_nao_nulos": 6,
+        "n_monomios_template": 7,
+        "tamanho_certificado_bits": 18,
+        "tempo_sintese_ms": 406.89992904663086,
+        "tempo_verificacao_ms": 0.0,
+        "verificador_ok": true
+      },
+      {
+        "familia": "votacao",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 4
+      },
+      {
+        "bits_coeficientes": 10,
+        "familia": "votacao",
+        "grau_min": 2,
+        "n": 5,
+        "n_monomios_nao_nulos": 10,
+        "n_monomios_template": 16,
+        "tamanho_certificado_bits": 60,
+        "tempo_sintese_ms": 58.20107460021973,
+        "tempo_verificacao_ms": 0.0,
+        "verificador_ok": true
+      },
+      {
+        "familia": "votacao",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 6
+      },
+      {
+        "familia": "aca110",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 4
+      },
+      {
+        "familia": "aca110",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 5
+      },
+      {
+        "familia": "aca110",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 6
+      },
+      {
+        "familia": "aleatoria",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 4
+      },
+      {
+        "familia": "aleatoria",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 5
+      },
+      {
+        "familia": "aleatoria",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 6
+      },
+      {
+        "familia": "contagem",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 4
+      },
+      {
+        "familia": "contagem",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 5
+      },
+      {
+        "familia": "contagem",
+        "grau_min": null,
+        "motivo": "nenhum certificado até grau 3",
+        "n": 6
+      }
+    ]
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:17:44+00:00",
+  "versao": "1.0.0"
+}

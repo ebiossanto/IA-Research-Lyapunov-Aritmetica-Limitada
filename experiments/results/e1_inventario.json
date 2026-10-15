@@ -1,0 +1,165 @@
+{
+  "experimento": "E1_inventario",
+  "python": "3.12.10",
+  "resultados": {
+    "leituras": {
+      "Teorema F1 (todo sistema finito tem ciclo)": "verificado: ciclos > 0 em todas as instâncias",
+      "Teorema F3 (ranking existe ⟺ X∖E acíclico)": "verificado: ranking_existe ⟺ não ciclo_fora_de_E"
+    },
+    "linhas": [
+      {
+        "ciclo_fora_de_E": false,
+        "ciclos": 1,
+        "estados": 16,
+        "familia": "descendente_g1",
+        "fixos": 1,
+        "n": 4,
+        "ranking_existe": true,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": false,
+        "ciclos": 1,
+        "estados": 32,
+        "familia": "descendente_g1",
+        "fixos": 1,
+        "n": 5,
+        "ranking_existe": true,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": false,
+        "ciclos": 1,
+        "estados": 64,
+        "familia": "descendente_g1",
+        "fixos": 1,
+        "n": 6,
+        "ranking_existe": true,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 7,
+        "estados": 16,
+        "familia": "votacao",
+        "fixos": 6,
+        "n": 4,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": false,
+        "ciclos": 12,
+        "estados": 32,
+        "familia": "votacao",
+        "fixos": 12,
+        "n": 5,
+        "ranking_existe": true,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 21,
+        "estados": 64,
+        "familia": "votacao",
+        "fixos": 20,
+        "n": 6,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 3,
+        "estados": 16,
+        "familia": "aca110",
+        "fixos": 1,
+        "n": 4,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": false,
+        "ciclos": 1,
+        "estados": 32,
+        "familia": "aca110",
+        "fixos": 1,
+        "n": 5,
+        "ranking_existe": true,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 3,
+        "estados": 64,
+        "familia": "aca110",
+        "fixos": 1,
+        "n": 6,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 3,
+        "estados": 16,
+        "familia": "aleatoria",
+        "fixos": 1,
+        "n": 4,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 3,
+        "estados": 32,
+        "familia": "aleatoria",
+        "fixos": 1,
+        "n": 5,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 4,
+        "estados": 64,
+        "familia": "aleatoria",
+        "fixos": 1,
+        "n": 6,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 6,
+        "estados": 16,
+        "familia": "contagem",
+        "fixos": 2,
+        "n": 4,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 8,
+        "estados": 32,
+        "familia": "contagem",
+        "fixos": 2,
+        "n": 5,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      },
+      {
+        "ciclo_fora_de_E": true,
+        "ciclos": 14,
+        "estados": 64,
+        "familia": "contagem",
+        "fixos": 2,
+        "n": 6,
+        "ranking_existe": false,
+        "tempo_s": 0.0
+      }
+    ]
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T20:16:59+00:00",
+  "versao": "1.0.0"
+}
