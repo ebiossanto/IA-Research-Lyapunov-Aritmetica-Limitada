@@ -1,36 +1,29 @@
 {
-  "experimento": "INDICE_ARTEFATOS",
+  "experimento": "INDICE_ARTEFATOS_ECCR",
   "python": "3.12.10",
-  "resultados": {
-    "artefatos": [
-      {
-        "arquivo": "e1_inventario.json",
-        "bytes": 3866,
-        "sha256": "49e06f3b61623275ad23ba6907d1b823080f25116375b14db57e8c4c54ad8d74"
-      },
-      {
-        "arquivo": "e2_sintese.json",
-        "bytes": 3254,
-        "sha256": "b1f6a7c5a95c5a60c126252b019554e340c5a09dcad691be868006a4e7106aab"
-      },
-      {
-        "arquivo": "e3_escalonamento.json",
-        "bytes": 1083,
-        "sha256": "731388ce4eec429c0b496306efcdc6441c8e3d5eb9d52ae2f6474bc87b15c919"
-      },
-      {
-        "arquivo": "e4_verificar_vs_buscar.json",
-        "bytes": 1284,
-        "sha256": "2ac985bcf3cb4f65583c780cb490dac7729fbd94244097ac1022d5e4f8af43c3"
-      },
-      {
-        "arquivo": "e5_ponte_H1.json",
-        "bytes": 6487,
-        "sha256": "96d1296feb0a4e0883070147d7c9c8edab3ec7e153875b5cb0791460607d1003"
-      }
-    ]
-  },
   "seed": 20261015,
-  "timestamp_utc": "2026-10-15T20:19:45+00:00",
-  "versao": "1.0.0"
+  "timestamp_utc": "2026-10-15T22:45:00+00:00",
+  "versao": "1.0.0",
+  "artefatos": [
+    {
+      "arquivo": "e_compilador_lyapunov_drat.json",
+      "bytes": 60932,
+      "sha256": "fd78979b10f3bab291e081d0ae791a71d7319464618f22eb97b6cbef3322295e"
+    },
+    {
+      "arquivo": "single.json",
+      "bytes": 56382,
+      "sha256": "dcdf77dab175c4b80333b4e6bfaf112fa1bb216b32e06fbc5c31ab14719c80c7"
+    },
+    {
+      "arquivo": "monte_carlo.json",
+      "bytes": 19780,
+      "sha256": "95b87e12e59c1a9c8efadcc1fbd0130489c90afc54ac57f63347f8f5b3b57976"
+    },
+    {
+      "arquivo": "counterexamples.json",
+      "bytes": 6749,
+      "sha256": "9a26fcf2ba406d4f3e87e05c6ad35cb01c9778d954a637f9bf4d0f80e506a19b"
+    }
+  ]
 }
