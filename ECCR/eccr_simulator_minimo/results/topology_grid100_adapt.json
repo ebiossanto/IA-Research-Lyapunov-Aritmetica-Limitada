@@ -1,0 +1,6633 @@
+{
+  "config": {
+    "nodes": 100,
+    "topology": "grid",
+    "edge_probability": 0.06,
+    "modules": 4,
+    "inter_module_probability": 0.008,
+    "initial_health": 1.0,
+    "functional_threshold": 0.45,
+    "damage_probability": 0.02,
+    "damage_intensity": 0.15,
+    "damage_mode": "random",
+    "adaptation_probability": 0.3,
+    "adaptation_intensity": 0.25,
+    "adaptation_delay": 1,
+    "adaptation_cost": 0.01,
+    "neighbor_damage_coupling": 0.1,
+    "neighbor_adaptation_coupling": 0.05,
+    "resource_budget": 25.0,
+    "steps": 100,
+    "collapse_fraction": 0.35,
+    "recovery_window": 15,
+    "seed": 20261015
+  },
+  "summary": {
+    "lambda_damage": 0.003230385807130807,
+    "lambda_adapt": 0.0023429999999999953,
+    "R_star": 0.7253003634513309,
+    "damage_trend": -2.1532044263282982e-07,
+    "adaptation_trend": -3.1325145692694246e-05,
+    "final_mean_health": 0.9112614192869188,
+    "final_functional_fraction": 1.0,
+    "minimum_functional_fraction": 1.0,
+    "area_of_functional_loss": 0.0,
+    "first_collapse_step": null,
+    "collapsed": false,
+    "recovery_time": 0,
+    "resource_remaining": 6.938893903907228e-18,
+    "event_count": 798,
+    "edge_count": 180,
+    "limiar_R_star_supported": false
+  },
+  "timeseries": [
+    {
+      "step": 0,
+      "mean_health": 0.997,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0,
+      "resource": 25.0,
+      "damage_concentration_gini": 0.9799999999999998
+    },
+    {
+      "step": 1,
+      "mean_health": 0.9984999999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0014999999999999148,
+      "resource": 24.84,
+      "damage_concentration_gini": 0.99
+    },
+    {
+      "step": 2,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.005999999999999943,
+      "adaptation": 0.0,
+      "resource": 24.84,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 3,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 24.52,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 4,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0014999999999999148,
+      "resource": 24.36,
+      "damage_concentration_gini": 0.94
+    },
+    {
+      "step": 5,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.0029999999999999714,
+      "resource": 24.04,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 6,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0029999999999999714,
+      "resource": 23.72,
+      "damage_concentration_gini": 0.94
+    },
+    {
+      "step": 7,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 23.4,
+      "damage_concentration_gini": 0.94
+    },
+    {
+      "step": 8,
+      "mean_health": 0.997,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.006000000000000085,
+      "resource": 22.759999999999998,
+      "damage_concentration_gini": 0.9799999999999998
+    },
+    {
+      "step": 9,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006000000000000085,
+      "adaptation": 0.0,
+      "resource": 22.759999999999998,
+      "damage_concentration_gini": 0.94
+    },
+    {
+      "step": 10,
+      "mean_health": 0.9895,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0015000000000000568,
+      "resource": 22.599999999999998,
+      "damage_concentration_gini": 0.9299999999999997
+    },
+    {
+      "step": 11,
+      "mean_health": 0.9895,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 22.279999999999998,
+      "damage_concentration_gini": 0.9299999999999997
+    },
+    {
+      "step": 12,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0014999999999999148,
+      "resource": 22.119999999999997,
+      "damage_concentration_gini": 0.94
+    },
+    {
+      "step": 13,
+      "mean_health": 0.9954999999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.004500000000000028,
+      "resource": 21.639999999999997,
+      "damage_concentration_gini": 0.97
+    },
+    {
+      "step": 14,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0,
+      "resource": 21.639999999999997,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 15,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 21.319999999999997,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 16,
+      "mean_health": 0.9939943750000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.001505625000000066,
+      "adaptation": 0.0030000000000001137,
+      "resource": 20.999999999999996,
+      "damage_concentration_gini": 0.9600280986575087
+    },
+    {
+      "step": 17,
+      "mean_health": 0.996994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.006005624999999952,
+      "resource": 20.359437499999995,
+      "damage_concentration_gini": 0.9800187149095445
+    },
+    {
+      "step": 18,
+      "mean_health": 0.990994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006000000000000085,
+      "adaptation": 0.0,
+      "resource": 20.359437499999995,
+      "damage_concentration_gini": 0.9400312304809495
+    },
+    {
+      "step": 19,
+      "mean_health": 0.9954999999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.006005624999999952,
+      "resource": 19.718874999999993,
+      "damage_concentration_gini": 0.97
+    },
+    {
+      "step": 20,
+      "mean_health": 0.9909924999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007507499999999965,
+      "adaptation": 0.0029999999999999714,
+      "resource": 19.398874999999993,
+      "damage_concentration_gini": 0.9400416319733556
+    },
+    {
+      "step": 21,
+      "mean_health": 0.987985,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006007499999999908,
+      "adaptation": 0.0029999999999999714,
+      "resource": 19.078874999999993,
+      "damage_concentration_gini": 0.9200749063670413
+    },
+    {
+      "step": 22,
+      "mean_health": 0.9909924999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006000000000000085,
+      "adaptation": 0.009007500000000022,
+      "resource": 18.118124999999992,
+      "damage_concentration_gini": 0.9400416319733556
+    },
+    {
+      "step": 23,
+      "mean_health": 0.9894925000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0030000000000001137,
+      "resource": 17.79812499999999,
+      "damage_concentration_gini": 0.9300428265524627
+    },
+    {
+      "step": 24,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.004507499999999993,
+      "resource": 17.31737499999999,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 25,
+      "mean_health": 0.9940000000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.006000000000000085,
+      "resource": 16.67737499999999,
+      "damage_concentration_gini": 0.96
+    },
+    {
+      "step": 26,
+      "mean_health": 0.9954999999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.0029999999999999714,
+      "resource": 16.35737499999999,
+      "damage_concentration_gini": 0.97
+    },
+    {
+      "step": 27,
+      "mean_health": 0.991,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0075,
+      "adaptation": 0.0029999999999999714,
+      "resource": 16.03737499999999,
+      "damage_concentration_gini": 0.9566666666666666
+    },
+    {
+      "step": 28,
+      "mean_health": 0.98948875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004511249999999904,
+      "adaptation": 0.0029999999999999714,
+      "resource": 15.71737499999999,
+      "damage_concentration_gini": 0.9471673207277915
+    },
+    {
+      "step": 29,
+      "mean_health": 0.989483125,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.0029999999999999714,
+      "resource": 15.39737499999999,
+      "damage_concentration_gini": 0.947168835799608
+    },
+    {
+      "step": 30,
+      "mean_health": 0.984983125,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007505625000000009,
+      "adaptation": 0.0030056249999999805,
+      "resource": 15.07681249999999,
+      "damage_concentration_gini": 0.9180509426894743
+    },
+    {
+      "step": 31,
+      "mean_health": 0.984983125,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 14.75681249999999,
+      "damage_concentration_gini": 0.9180509426894743
+    },
+    {
+      "step": 32,
+      "mean_health": 0.9844775,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.0025,
+      "resource": 14.49681249999999,
+      "damage_concentration_gini": 0.8965654694797873
+    },
+    {
+      "step": 33,
+      "mean_health": 0.987483125,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.006011249999999961,
+      "resource": 13.85568749999999,
+      "damage_concentration_gini": 0.916472262445698
+    },
+    {
+      "step": 34,
+      "mean_health": 0.98948875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0020056250000000373,
+      "resource": 13.63512499999999,
+      "damage_concentration_gini": 0.9300535140920447
+    },
+    {
+      "step": 35,
+      "mean_health": 0.98948875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 13.31512499999999,
+      "damage_concentration_gini": 0.9471566179093831
+    },
+    {
+      "step": 36,
+      "mean_health": 0.990994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.001505624999999924,
+      "resource": 13.15456249999999,
+      "damage_concentration_gini": 0.9566749947949198
+    },
+    {
+      "step": 37,
+      "mean_health": 0.987994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0,
+      "resource": 13.15456249999999,
+      "damage_concentration_gini": 0.9375152272372325
+    },
+    {
+      "step": 38,
+      "mean_health": 0.991994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.007000000000000029,
+      "resource": 12.41456249999999,
+      "damage_concentration_gini": 0.9462807401046138
+    },
+    {
+      "step": 39,
+      "mean_health": 0.9889943750000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0015000000000000568,
+      "resource": 12.25456249999999,
+      "damage_concentration_gini": 0.9263961610540066
+    },
+    {
+      "step": 40,
+      "mean_health": 0.982994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006000000000000085,
+      "adaptation": 0.0,
+      "resource": 12.25456249999999,
+      "damage_concentration_gini": 0.8865048329596823
+    },
+    {
+      "step": 41,
+      "mean_health": 0.9875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.006005624999999952,
+      "resource": 11.61399999999999,
+      "damage_concentration_gini": 0.9163999999999999
+    },
+    {
+      "step": 42,
+      "mean_health": 0.992,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.004500000000000028,
+      "resource": 11.13399999999999,
+      "damage_concentration_gini": 0.94625
+    },
+    {
+      "step": 43,
+      "mean_health": 0.997,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.006500000000000057,
+      "resource": 10.433999999999989,
+      "damage_concentration_gini": 0.9799999999999998
+    },
+    {
+      "step": 44,
+      "mean_health": 0.9925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0,
+      "resource": 10.433999999999989,
+      "damage_concentration_gini": 0.95
+    },
+    {
+      "step": 45,
+      "mean_health": 0.985,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0075,
+      "adaptation": 0.0,
+      "resource": 10.433999999999989,
+      "damage_concentration_gini": 0.8999999999999999
+    },
+    {
+      "step": 46,
+      "mean_health": 0.9834925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004507499999999993,
+      "adaptation": 0.0029999999999999714,
+      "resource": 10.113999999999988,
+      "damage_concentration_gini": 0.8900454338936847
+    },
+    {
+      "step": 47,
+      "mean_health": 0.9865,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.007507500000000107,
+      "resource": 9.313249999999988,
+      "damage_concentration_gini": 0.9100000000000004
+    },
+    {
+      "step": 48,
+      "mean_health": 0.9834925,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004507499999999993,
+      "adaptation": 0.0014999999999999148,
+      "resource": 9.153249999999987,
+      "damage_concentration_gini": 0.8900454338936847
+    },
+    {
+      "step": 49,
+      "mean_health": 0.985,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0015075000000000216,
+      "resource": 8.992499999999987,
+      "damage_concentration_gini": 0.8999999999999999
+    },
+    {
+      "step": 50,
+      "mean_health": 0.977494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.01050562499999998,
+      "adaptation": 0.0029999999999999714,
+      "resource": 8.672499999999987,
+      "damage_concentration_gini": 0.8686919936682498
+    },
+    {
+      "step": 51,
+      "mean_health": 0.989494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.013500000000000085,
+      "resource": 7.232499999999986,
+      "damage_concentration_gini": 0.9471550954845618
+    },
+    {
+      "step": 52,
+      "mean_health": 0.989494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.0030056249999999805,
+      "resource": 6.911937499999985,
+      "damage_concentration_gini": 0.9471550954845618
+    },
+    {
+      "step": 53,
+      "mean_health": 0.9939943750000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.006000000000000085,
+      "resource": 6.271937499999985,
+      "damage_concentration_gini": 0.9749953168904153
+    },
+    {
+      "step": 54,
+      "mean_health": 0.991994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0025,
+      "resource": 6.011937499999985,
+      "damage_concentration_gini": 0.9462807401046138
+    },
+    {
+      "step": 55,
+      "mean_health": 0.987486875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004507499999999993,
+      "adaptation": 0.0,
+      "resource": 6.011937499999985,
+      "damage_concentration_gini": 0.9164682083811997
+    },
+    {
+      "step": 56,
+      "mean_health": 0.9904943749999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.004507499999999993,
+      "resource": 5.531187499999985,
+      "damage_concentration_gini": 0.9363475573673483
+    },
+    {
+      "step": 57,
+      "mean_health": 0.9954999999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.006505624999999924,
+      "resource": 4.830624999999984,
+      "damage_concentration_gini": 0.97
+    },
+    {
+      "step": 58,
+      "mean_health": 0.9940000000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.0,
+      "resource": 4.830624999999984,
+      "damage_concentration_gini": 0.96
+    },
+    {
+      "step": 59,
+      "mean_health": 0.990994375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004505625000000037,
+      "adaptation": 0.0014999999999999148,
+      "resource": 4.670624999999984,
+      "damage_concentration_gini": 0.9400312304809495
+    },
+    {
+      "step": 60,
+      "mean_health": 0.9939943750000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0030000000000001137,
+      "resource": 4.350624999999984,
+      "damage_concentration_gini": 0.9600280986575087
+    },
+    {
+      "step": 61,
+      "mean_health": 0.98648875,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007505625000000009,
+      "adaptation": 0.0,
+      "resource": 4.350624999999984,
+      "damage_concentration_gini": 0.9100582847626977
+    },
+    {
+      "step": 62,
+      "mean_health": 0.986483125,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.0029999999999999714,
+      "resource": 4.030624999999984,
+      "damage_concentration_gini": 0.910074906367041
+    },
+    {
+      "step": 63,
+      "mean_health": 0.992494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.007511250000000018,
+      "resource": 3.229499999999983,
+      "damage_concentration_gini": 0.9500299775168624
+    },
+    {
+      "step": 64,
+      "mean_health": 0.9954887289062501,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015056460937499594,
+      "adaptation": 0.004500000000000028,
+      "resource": 2.7494999999999825,
+      "damage_concentration_gini": 0.9700250310550296
+    },
+    {
+      "step": 65,
+      "mean_health": 0.9954887289062501,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.0015000000000000568,
+      "resource": 2.5894999999999824,
+      "damage_concentration_gini": 0.9700250310550296
+    },
+    {
+      "step": 66,
+      "mean_health": 0.9954943749999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004505625000000037,
+      "adaptation": 0.00451127109374994,
+      "resource": 2.108372890624982,
+      "damage_concentration_gini": 0.9700249687890137
+    },
+    {
+      "step": 67,
+      "mean_health": 0.992494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0,
+      "resource": 2.108372890624982,
+      "damage_concentration_gini": 0.9500299775168624
+    },
+    {
+      "step": 68,
+      "mean_health": 0.989494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.005999999999999943,
+      "adaptation": 0.0029999999999999714,
+      "resource": 1.7883728906249816,
+      "damage_concentration_gini": 0.9300321256469748
+    },
+    {
+      "step": 69,
+      "mean_health": 0.992494375,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0029999999999999714,
+      "resource": 1.4683728906249813,
+      "damage_concentration_gini": 0.9500299775168624
+    },
+    {
+      "step": 70,
+      "mean_health": 0.9939943750000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0,
+      "adaptation": 0.0015000000000000568,
+      "resource": 1.3083728906249812,
+      "damage_concentration_gini": 0.9600280986575087
+    },
+    {
+      "step": 71,
+      "mean_health": 0.9939868749999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015075000000000216,
+      "adaptation": 0.0014999999999999148,
+      "resource": 1.148372890624981,
+      "damage_concentration_gini": 0.9600467726847521
+    },
+    {
+      "step": 72,
+      "mean_health": 0.9924793375000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.003007537499999984,
+      "adaptation": 0.0015000000000000568,
+      "resource": 0.988372890624981,
+      "damage_concentration_gini": 0.9500600346046641
+    },
+    {
+      "step": 73,
+      "mean_health": 0.9939868749999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.003007537499999984,
+      "resource": 0.667619140624981,
+      "damage_concentration_gini": 0.9600467726847521
+    },
+    {
+      "step": 74,
+      "mean_health": 0.9939868749999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0029999999999999714,
+      "adaptation": 0.0029999999999999714,
+      "resource": 0.3476191406249809,
+      "damage_concentration_gini": 0.9600467726847521
+    },
+    {
+      "step": 75,
+      "mean_health": 0.9926630664062498,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004499999999999886,
+      "adaptation": 0.0031761914062496998,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.9508890166670647
+    },
+    {
+      "step": 76,
+      "mean_health": 0.9911630664062498,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0014999999999999148,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.9409226413467966
+    },
+    {
+      "step": 77,
+      "mean_health": 0.9866630664062498,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004500000000000028,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.927017006638345
+    },
+    {
+      "step": 78,
+      "mean_health": 0.9791574414062498,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007505625000000009,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8937083828817061
+    },
+    {
+      "step": 79,
+      "mean_health": 0.9761357567382811,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030216846679687135,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.87442097122693
+    },
+    {
+      "step": 80,
+      "mean_health": 0.9746357567382811,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8646973830127835
+    },
+    {
+      "step": 81,
+      "mean_health": 0.971622594238281,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.003013162499999993,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8451807080921543
+    },
+    {
+      "step": 82,
+      "mean_health": 0.9701169692382812,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.001505624999999924,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8353843806729069
+    },
+    {
+      "step": 83,
+      "mean_health": 0.9686169692382811,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015000000000000568,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8255677197726741
+    },
+    {
+      "step": 84,
+      "mean_health": 0.9656113442382811,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030056249999999805,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.8058903519677072
+    },
+    {
+      "step": 85,
+      "mean_health": 0.9610831981445311,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004528146093749967,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.7763299218012545
+    },
+    {
+      "step": 86,
+      "mean_health": 0.9565643636904295,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004518834454101608,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.7646796886788858
+    },
+    {
+      "step": 87,
+      "mean_health": 0.9520474465029295,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004516917187499985,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.7351535733347403
+    },
+    {
+      "step": 88,
+      "mean_health": 0.9475267932373045,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004520653265625043,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.7055693138310246
+    },
+    {
+      "step": 89,
+      "mean_health": 0.9445004682373045,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.003026325000000014,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6858355907075222
+    },
+    {
+      "step": 90,
+      "mean_health": 0.9414854026123045,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030150656249999484,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6989476428144341
+    },
+    {
+      "step": 91,
+      "mean_health": 0.9384703651123045,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030150374999999485,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6794720445082791
+    },
+    {
+      "step": 92,
+      "mean_health": 0.9339364455185545,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004533919593750113,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6803247773885259
+    },
+    {
+      "step": 93,
+      "mean_health": 0.9278950027094334,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.006041442809121094,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6562383386330382
+    },
+    {
+      "step": 94,
+      "mean_health": 0.9248781065365819,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0030168961728514886,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6371873304433797
+    },
+    {
+      "step": 95,
+      "mean_health": 0.9218574039101756,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.003020702626406262,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.618072046712905
+    },
+    {
+      "step": 96,
+      "mean_health": 0.9203404864059728,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.001516917504202837,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.6085001811525941
+    },
+    {
+      "step": 97,
+      "mean_health": 0.9173178596852697,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.00302262672070313,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.5892973315379484
+    },
+    {
+      "step": 98,
+      "mean_health": 0.9158008999935667,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.0015169596917029083,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.5796817754139889
+    },
+    {
+      "step": 99,
+      "mean_health": 0.9112614192869188,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.004539480706647936,
+      "adaptation": 0.0,
+      "resource": 6.938893903907228e-18,
+      "damage_concentration_gini": 0.5952872949031562
+    }
+  ],
+  "events": [
+    {
+      "step": 0,
+      "kind": "damage",
+      "node": 45,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 0,
+      "kind": "damage",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 0,
+      "kind": "adaptation_scheduled",
+      "node": 45,
+      "magnitude": 0.25,
+      "detail": "due=1"
+    },
+    {
+      "step": 1,
+      "kind": "adaptation_applied",
+      "node": 45,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 15,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 47,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 55,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 88,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 2,
+      "kind": "adaptation_scheduled",
+      "node": 47,
+      "magnitude": 0.25,
+      "detail": "due=3"
+    },
+    {
+      "step": 2,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=3"
+    },
+    {
+      "step": 3,
+      "kind": "damage",
+      "node": 50,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 3,
+      "kind": "damage",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_scheduled",
+      "node": 47,
+      "magnitude": 0.25,
+      "detail": "due=4"
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_scheduled",
+      "node": 55,
+      "magnitude": 0.25,
+      "detail": "due=4"
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_applied",
+      "node": 47,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_applied",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 4,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 4,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 4,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=5"
+    },
+    {
+      "step": 4,
+      "kind": "adaptation_scheduled",
+      "node": 95,
+      "magnitude": 0.25,
+      "detail": "due=5"
+    },
+    {
+      "step": 4,
+      "kind": "adaptation_applied",
+      "node": 55,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 5,
+      "kind": "damage",
+      "node": 99,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_scheduled",
+      "node": 50,
+      "magnitude": 0.25,
+      "detail": "due=6"
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_scheduled",
+      "node": 88,
+      "magnitude": 0.25,
+      "detail": "due=6"
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_applied",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 6,
+      "kind": "damage",
+      "node": 13,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 6,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 6,
+      "kind": "damage",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=7"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=7"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_applied",
+      "node": 50,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_applied",
+      "node": 88,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 7,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 7,
+      "kind": "damage",
+      "node": 83,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_scheduled",
+      "node": 13,
+      "magnitude": 0.25,
+      "detail": "due=8"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_scheduled",
+      "node": 15,
+      "magnitude": 0.25,
+      "detail": "due=8"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=8"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=8"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_applied",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_applied",
+      "node": 99,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_scheduled",
+      "node": 13,
+      "magnitude": 0.25,
+      "detail": "due=9"
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_scheduled",
+      "node": 15,
+      "magnitude": 0.25,
+      "detail": "due=9"
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=9"
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_applied",
+      "node": 13,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_applied",
+      "node": 15,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_applied",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_applied",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 39,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 58,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 9,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=10"
+    },
+    {
+      "step": 10,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 10,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 10,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=11"
+    },
+    {
+      "step": 10,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=11"
+    },
+    {
+      "step": 10,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=11"
+    },
+    {
+      "step": 10,
+      "kind": "adaptation_applied",
+      "node": 83,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 11,
+      "kind": "damage",
+      "node": 1,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 11,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=12"
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=12"
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_applied",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_scheduled",
+      "node": 8,
+      "magnitude": 0.25,
+      "detail": "due=13"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=13"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_scheduled",
+      "node": 58,
+      "magnitude": 0.25,
+      "detail": "due=13"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_applied",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_scheduled",
+      "node": 8,
+      "magnitude": 0.25,
+      "detail": "due=14"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_applied",
+      "node": 8,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_applied",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_applied",
+      "node": 58,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 14,
+      "kind": "damage",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 14,
+      "kind": "damage",
+      "node": 98,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_scheduled",
+      "node": 67,
+      "magnitude": 0.25,
+      "detail": "due=15"
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_scheduled",
+      "node": 95,
+      "magnitude": 0.25,
+      "detail": "due=15"
+    },
+    {
+      "step": 15,
+      "kind": "damage",
+      "node": 61,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 15,
+      "kind": "damage",
+      "node": 86,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 86,
+      "magnitude": 0.25,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_applied",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_applied",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "damage",
+      "node": 88,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 1,
+      "magnitude": 0.25,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 61,
+      "magnitude": 0.25,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 88,
+      "magnitude": 0.25,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 98,
+      "magnitude": 0.25,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 39,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 86,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 17,
+      "kind": "damage",
+      "node": 11,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_scheduled",
+      "node": 1,
+      "magnitude": 0.25,
+      "detail": "due=18"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 1,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 61,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 88,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 98,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 40,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=19"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 11,
+      "magnitude": 0.25,
+      "detail": "due=19"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 40,
+      "magnitude": 0.25,
+      "detail": "due=19"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=19"
+    },
+    {
+      "step": 19,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 11,
+      "magnitude": 0.25,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 25,
+      "magnitude": 0.25,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 40,
+      "magnitude": 0.25,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 11,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 40,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 20,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 46,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 91,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.25,
+      "detail": "due=21"
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=21"
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_applied",
+      "node": 3,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_applied",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 1,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 1,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 46,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_applied",
+      "node": 20,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_applied",
+      "node": 42,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 63,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=23"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=23"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_scheduled",
+      "node": 67,
+      "magnitude": 0.25,
+      "detail": "due=23"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=23"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_scheduled",
+      "node": 91,
+      "magnitude": 0.25,
+      "detail": "due=23"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 1,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.15074999999999994,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 46,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 23,
+      "kind": "damage",
+      "node": 52,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 23,
+      "kind": "damage",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 23,
+      "kind": "damage",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 52,
+      "magnitude": 0.25,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 67,
+      "magnitude": 0.25,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 91,
+      "magnitude": 0.25,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_applied",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_applied",
+      "node": 91,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 24,
+      "kind": "damage",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 59,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_applied",
+      "node": 30,
+      "magnitude": 0.15074999999999994,
+      "detail": ""
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_applied",
+      "node": 52,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "damage",
+      "node": 6,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 25,
+      "kind": "damage",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 25,
+      "kind": "damage",
+      "node": 18,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.25,
+      "detail": "due=26"
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_scheduled",
+      "node": 18,
+      "magnitude": 0.25,
+      "detail": "due=26"
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 26,
+      "kind": "damage",
+      "node": 98,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_scheduled",
+      "node": 6,
+      "magnitude": 0.25,
+      "detail": "due=27"
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_scheduled",
+      "node": 18,
+      "magnitude": 0.25,
+      "detail": "due=27"
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_scheduled",
+      "node": 63,
+      "magnitude": 0.25,
+      "detail": "due=27"
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_applied",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_applied",
+      "node": 18,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 11,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 38,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 98,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 11,
+      "magnitude": 0.25,
+      "detail": "due=28"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 38,
+      "magnitude": 0.25,
+      "detail": "due=28"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 63,
+      "magnitude": 0.25,
+      "detail": "due=28"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_applied",
+      "node": 6,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_applied",
+      "node": 63,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "node": 68,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "node": 88,
+      "magnitude": 0.15112499999999995,
+      "detail": "random"
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_scheduled",
+      "node": 11,
+      "magnitude": 0.25,
+      "detail": "due=29"
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_scheduled",
+      "node": 68,
+      "magnitude": 0.25,
+      "detail": "due=29"
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=29"
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_applied",
+      "node": 11,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_applied",
+      "node": 38,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 29,
+      "kind": "damage",
+      "node": 36,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 29,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 29,
+      "kind": "adaptation_scheduled",
+      "node": 23,
+      "magnitude": 0.25,
+      "detail": "due=30"
+    },
+    {
+      "step": 29,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=30"
+    },
+    {
+      "step": 29,
+      "kind": "adaptation_applied",
+      "node": 68,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 29,
+      "kind": "adaptation_applied",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 0,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 13,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 27,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_scheduled",
+      "node": 0,
+      "magnitude": 0.25,
+      "detail": "due=31"
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=31"
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_applied",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_applied",
+      "node": 36,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 31,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 31,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=32"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_scheduled",
+      "node": 98,
+      "magnitude": 0.25,
+      "detail": "due=32"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_applied",
+      "node": 0,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_applied",
+      "node": 74,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "node": 52,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_scheduled",
+      "node": 27,
+      "magnitude": 0.25,
+      "detail": "due=33"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=33"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_scheduled",
+      "node": 59,
+      "magnitude": 0.25,
+      "detail": "due=33"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_scheduled",
+      "node": 88,
+      "magnitude": 0.25,
+      "detail": "due=33"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_applied",
+      "node": 98,
+      "magnitude": 0.25,
+      "detail": ""
+    },
+    {
+      "step": 33,
+      "kind": "damage",
+      "node": 56,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 33,
+      "kind": "damage",
+      "node": 83,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=34"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=34"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_scheduled",
+      "node": 88,
+      "magnitude": 0.25,
+      "detail": "due=34"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_scheduled",
+      "node": 98,
+      "magnitude": 0.25,
+      "detail": "due=34"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_applied",
+      "node": 27,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_applied",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_applied",
+      "node": 88,
+      "magnitude": 0.15112499999999995,
+      "detail": ""
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=35"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=35"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_applied",
+      "node": 83,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_applied",
+      "node": 98,
+      "magnitude": 0.050000000000000044,
+      "detail": ""
+    },
+    {
+      "step": 35,
+      "kind": "damage",
+      "node": 18,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 35,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_scheduled",
+      "node": 52,
+      "magnitude": 0.25,
+      "detail": "due=36"
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 36,
+      "kind": "adaptation_applied",
+      "node": 52,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 37,
+      "kind": "damage",
+      "node": 53,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 37,
+      "kind": "damage",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=38"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=38"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 59,
+      "magnitude": 0.25,
+      "detail": "due=38"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=38"
+    },
+    {
+      "step": 38,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 38,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_scheduled",
+      "node": 53,
+      "magnitude": 0.25,
+      "detail": "due=39"
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=39"
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 56,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 59,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": ""
+    },
+    {
+      "step": 39,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 39,
+      "kind": "damage",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 39,
+      "kind": "damage",
+      "node": 85,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 39,
+      "kind": "adaptation_applied",
+      "node": 53,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 33,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 48,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 55,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_scheduled",
+      "node": 13,
+      "magnitude": 0.25,
+      "detail": "due=41"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=41"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=41"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=41"
+    },
+    {
+      "step": 41,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.25,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 48,
+      "magnitude": 0.25,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_applied",
+      "node": 13,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_applied",
+      "node": 29,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_applied",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 33,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 55,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 85,
+      "magnitude": 0.25,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 48,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "damage",
+      "node": 82,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_scheduled",
+      "node": 55,
+      "magnitude": 0.25,
+      "detail": "due=44"
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 33,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 55,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 73,
+      "magnitude": 0.050000000000000044,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 85,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 44,
+      "kind": "damage",
+      "node": 51,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 44,
+      "kind": "damage",
+      "node": 52,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 44,
+      "kind": "damage",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 38,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 75,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 45,
+      "kind": "adaptation_scheduled",
+      "node": 51,
+      "magnitude": 0.25,
+      "detail": "due=46"
+    },
+    {
+      "step": 45,
+      "kind": "adaptation_scheduled",
+      "node": 52,
+      "magnitude": 0.25,
+      "detail": "due=46"
+    },
+    {
+      "step": 46,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 46,
+      "kind": "damage",
+      "node": 34,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 46,
+      "kind": "damage",
+      "node": 58,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.25,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 38,
+      "magnitude": 0.25,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 58,
+      "magnitude": 0.25,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 82,
+      "magnitude": 0.25,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_applied",
+      "node": 51,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_applied",
+      "node": 52,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 47,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 47,
+      "kind": "damage",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=48"
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15074999999999994,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 38,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 58,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 82,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 48,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 48,
+      "kind": "damage",
+      "node": 49,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 48,
+      "kind": "damage",
+      "node": 51,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 48,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=49"
+    },
+    {
+      "step": 48,
+      "kind": "adaptation_applied",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 18,
+      "magnitude": 0.25,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_applied",
+      "node": 3,
+      "magnitude": 0.15074999999999994,
+      "detail": ""
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 48,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 77,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "damage",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 49,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 51,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 95,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=51"
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_applied",
+      "node": 18,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 50,
+      "kind": "adaptation_applied",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "damage",
+      "node": 43,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 48,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 95,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=52"
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 34,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 49,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 51,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 73,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 75,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 95,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 51,
+      "kind": "adaptation_applied",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 52,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 52,
+      "kind": "damage",
+      "node": 53,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=53"
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=53"
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_scheduled",
+      "node": 77,
+      "magnitude": 0.25,
+      "detail": "due=53"
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=53"
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_applied",
+      "node": 43,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 52,
+      "kind": "adaptation_applied",
+      "node": 48,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 53,
+      "kind": "damage",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=54"
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=54"
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_scheduled",
+      "node": 77,
+      "magnitude": 0.25,
+      "detail": "due=54"
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=54"
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_applied",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_applied",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_applied",
+      "node": 77,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 53,
+      "kind": "adaptation_applied",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 54,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 54,
+      "kind": "damage",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 54,
+      "kind": "damage",
+      "node": 90,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 54,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": ""
+    },
+    {
+      "step": 55,
+      "kind": "damage",
+      "node": 19,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 55,
+      "kind": "damage",
+      "node": 57,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 55,
+      "kind": "damage",
+      "node": 79,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 55,
+      "kind": "adaptation_scheduled",
+      "node": 57,
+      "magnitude": 0.25,
+      "detail": "due=56"
+    },
+    {
+      "step": 55,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=56"
+    },
+    {
+      "step": 55,
+      "kind": "adaptation_scheduled",
+      "node": 90,
+      "magnitude": 0.25,
+      "detail": "due=56"
+    },
+    {
+      "step": 56,
+      "kind": "damage",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=57"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_scheduled",
+      "node": 19,
+      "magnitude": 0.25,
+      "detail": "due=57"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_scheduled",
+      "node": 53,
+      "magnitude": 0.25,
+      "detail": "due=57"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=57"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=57"
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_applied",
+      "node": 57,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_applied",
+      "node": 79,
+      "magnitude": 0.15074999999999994,
+      "detail": ""
+    },
+    {
+      "step": 56,
+      "kind": "adaptation_applied",
+      "node": 90,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 57,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=58"
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=58"
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.050000000000000044,
+      "detail": ""
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_applied",
+      "node": 19,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_applied",
+      "node": 53,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 57,
+      "kind": "adaptation_applied",
+      "node": 78,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 58,
+      "kind": "damage",
+      "node": 64,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 58,
+      "kind": "adaptation_scheduled",
+      "node": 64,
+      "magnitude": 0.25,
+      "detail": "due=59"
+    },
+    {
+      "step": 59,
+      "kind": "damage",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 59,
+      "kind": "damage",
+      "node": 24,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 59,
+      "kind": "damage",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 59,
+      "kind": "adaptation_scheduled",
+      "node": 23,
+      "magnitude": 0.25,
+      "detail": "due=60"
+    },
+    {
+      "step": 59,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=60"
+    },
+    {
+      "step": 59,
+      "kind": "adaptation_applied",
+      "node": 64,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 60,
+      "kind": "adaptation_applied",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 60,
+      "kind": "adaptation_applied",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 61,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 61,
+      "kind": "damage",
+      "node": 13,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 61,
+      "kind": "damage",
+      "node": 36,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 61,
+      "kind": "damage",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 61,
+      "kind": "damage",
+      "node": 56,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 61,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=62"
+    },
+    {
+      "step": 61,
+      "kind": "adaptation_scheduled",
+      "node": 25,
+      "magnitude": 0.25,
+      "detail": "due=62"
+    },
+    {
+      "step": 62,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 62,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 13,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 24,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=63"
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_applied",
+      "node": 12,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 62,
+      "kind": "adaptation_applied",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 63,
+      "kind": "damage",
+      "node": 10,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_scheduled",
+      "node": 24,
+      "magnitude": 0.25,
+      "detail": "due=64"
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=64"
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=64"
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=64"
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_applied",
+      "node": 13,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_applied",
+      "node": 24,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 63,
+      "kind": "adaptation_applied",
+      "node": 56,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 64,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.15056460937499994,
+      "detail": "random"
+    },
+    {
+      "step": 64,
+      "kind": "adaptation_scheduled",
+      "node": 10,
+      "magnitude": 0.25,
+      "detail": "due=65"
+    },
+    {
+      "step": 64,
+      "kind": "adaptation_applied",
+      "node": 36,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 64,
+      "kind": "adaptation_applied",
+      "node": 44,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 64,
+      "kind": "adaptation_applied",
+      "node": 62,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 65,
+      "kind": "damage",
+      "node": 72,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 65,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=66"
+    },
+    {
+      "step": 65,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=66"
+    },
+    {
+      "step": 65,
+      "kind": "adaptation_scheduled",
+      "node": 72,
+      "magnitude": 0.25,
+      "detail": "due=66"
+    },
+    {
+      "step": 65,
+      "kind": "adaptation_applied",
+      "node": 10,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 66,
+      "kind": "damage",
+      "node": 60,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 66,
+      "kind": "damage",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 66,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 66,
+      "kind": "adaptation_applied",
+      "node": 22,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 66,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15056460937499994,
+      "detail": ""
+    },
+    {
+      "step": 66,
+      "kind": "adaptation_applied",
+      "node": 72,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 67,
+      "kind": "damage",
+      "node": 39,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 67,
+      "kind": "damage",
+      "node": 93,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 67,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=68"
+    },
+    {
+      "step": 67,
+      "kind": "adaptation_scheduled",
+      "node": 93,
+      "magnitude": 0.25,
+      "detail": "due=68"
+    },
+    {
+      "step": 68,
+      "kind": "damage",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 68,
+      "kind": "damage",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 68,
+      "kind": "damage",
+      "node": 64,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 68,
+      "kind": "damage",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 68,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.25,
+      "detail": "due=69"
+    },
+    {
+      "step": 68,
+      "kind": "adaptation_scheduled",
+      "node": 64,
+      "magnitude": 0.25,
+      "detail": "due=69"
+    },
+    {
+      "step": 68,
+      "kind": "adaptation_scheduled",
+      "node": 93,
+      "magnitude": 0.25,
+      "detail": "due=69"
+    },
+    {
+      "step": 68,
+      "kind": "adaptation_applied",
+      "node": 39,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 68,
+      "kind": "adaptation_applied",
+      "node": 93,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 69,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.25,
+      "detail": "due=70"
+    },
+    {
+      "step": 69,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=70"
+    },
+    {
+      "step": 69,
+      "kind": "adaptation_applied",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 69,
+      "kind": "adaptation_applied",
+      "node": 64,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 70,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=71"
+    },
+    {
+      "step": 70,
+      "kind": "adaptation_applied",
+      "node": 60,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 71,
+      "kind": "damage",
+      "node": 96,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 71,
+      "kind": "adaptation_scheduled",
+      "node": 23,
+      "magnitude": 0.25,
+      "detail": "due=72"
+    },
+    {
+      "step": 71,
+      "kind": "adaptation_applied",
+      "node": 97,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 72,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 72,
+      "kind": "damage",
+      "node": 95,
+      "magnitude": 0.15075375000000002,
+      "detail": "random"
+    },
+    {
+      "step": 72,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=73"
+    },
+    {
+      "step": 72,
+      "kind": "adaptation_scheduled",
+      "node": 23,
+      "magnitude": 0.25,
+      "detail": "due=73"
+    },
+    {
+      "step": 72,
+      "kind": "adaptation_scheduled",
+      "node": 95,
+      "magnitude": 0.25,
+      "detail": "due=73"
+    },
+    {
+      "step": 72,
+      "kind": "adaptation_applied",
+      "node": 23,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 73,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 73,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=74"
+    },
+    {
+      "step": 73,
+      "kind": "adaptation_scheduled",
+      "node": 67,
+      "magnitude": 0.25,
+      "detail": "due=74"
+    },
+    {
+      "step": 73,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 73,
+      "kind": "adaptation_applied",
+      "node": 95,
+      "magnitude": 0.15075375000000002,
+      "detail": ""
+    },
+    {
+      "step": 74,
+      "kind": "damage",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 74,
+      "kind": "damage",
+      "node": 80,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 74,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.25,
+      "detail": "due=75"
+    },
+    {
+      "step": 74,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=75"
+    },
+    {
+      "step": 74,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=75"
+    },
+    {
+      "step": 74,
+      "kind": "adaptation_applied",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 74,
+      "kind": "adaptation_applied",
+      "node": 67,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 75,
+      "kind": "damage",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 75,
+      "kind": "damage",
+      "node": 43,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 75,
+      "kind": "damage",
+      "node": 75,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 75,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=76"
+    },
+    {
+      "step": 75,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 75,
+      "kind": "adaptation_applied",
+      "node": 73,
+      "magnitude": 0.15056249999999993,
+      "detail": ""
+    },
+    {
+      "step": 75,
+      "kind": "adaptation_applied",
+      "node": 96,
+      "magnitude": 0.017056640624980912,
+      "detail": ""
+    },
+    {
+      "step": 76,
+      "kind": "damage",
+      "node": 83,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 76,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=77"
+    },
+    {
+      "step": 76,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=77"
+    },
+    {
+      "step": 77,
+      "kind": "damage",
+      "node": 39,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 77,
+      "kind": "damage",
+      "node": 56,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 77,
+      "kind": "damage",
+      "node": 96,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 77,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=78"
+    },
+    {
+      "step": 77,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=78"
+    },
+    {
+      "step": 78,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 78,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 78,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 78,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 78,
+      "kind": "damage",
+      "node": 43,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 78,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=79"
+    },
+    {
+      "step": 79,
+      "kind": "damage",
+      "node": 70,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 79,
+      "kind": "damage",
+      "node": 97,
+      "magnitude": 0.1514184667968751,
+      "detail": "random"
+    },
+    {
+      "step": 79,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=80"
+    },
+    {
+      "step": 79,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=80"
+    },
+    {
+      "step": 79,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=80"
+    },
+    {
+      "step": 79,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=80"
+    },
+    {
+      "step": 79,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=80"
+    },
+    {
+      "step": 80,
+      "kind": "damage",
+      "node": 99,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 80,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=81"
+    },
+    {
+      "step": 81,
+      "kind": "damage",
+      "node": 34,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 81,
+      "kind": "damage",
+      "node": 60,
+      "magnitude": 0.15075375000000002,
+      "detail": "random"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 81,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=82"
+    },
+    {
+      "step": 82,
+      "kind": "damage",
+      "node": 73,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 82,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=83"
+    },
+    {
+      "step": 83,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 83,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=84"
+    },
+    {
+      "step": 84,
+      "kind": "damage",
+      "node": 79,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 84,
+      "kind": "damage",
+      "node": 81,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 84,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=85"
+    },
+    {
+      "step": 85,
+      "kind": "damage",
+      "node": 36,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 85,
+      "kind": "damage",
+      "node": 44,
+      "magnitude": 0.15168960937499998,
+      "detail": "random"
+    },
+    {
+      "step": 85,
+      "kind": "damage",
+      "node": 78,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 85,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=86"
+    },
+    {
+      "step": 85,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=86"
+    },
+    {
+      "step": 85,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=86"
+    },
+    {
+      "step": 85,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=86"
+    },
+    {
+      "step": 85,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=86"
+    },
+    {
+      "step": 86,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 86,
+      "kind": "damage",
+      "node": 20,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 86,
+      "kind": "damage",
+      "node": 43,
+      "magnitude": 0.15113344541015628,
+      "detail": "random"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 86,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=87"
+    },
+    {
+      "step": 87,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 87,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.15056460937499994,
+      "detail": "random"
+    },
+    {
+      "step": 87,
+      "kind": "damage",
+      "node": 74,
+      "magnitude": 0.15112710937499996,
+      "detail": "random"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 87,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=88"
+    },
+    {
+      "step": 88,
+      "kind": "damage",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 88,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.15149999999999997,
+      "detail": "random"
+    },
+    {
+      "step": 88,
+      "kind": "damage",
+      "node": 61,
+      "magnitude": 0.1505653265625,
+      "detail": "random"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 88,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=89"
+    },
+    {
+      "step": 89,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15112499999999995,
+      "detail": "random"
+    },
+    {
+      "step": 89,
+      "kind": "damage",
+      "node": 19,
+      "magnitude": 0.15150750000000002,
+      "detail": "random"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 89,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=90"
+    },
+    {
+      "step": 90,
+      "kind": "damage",
+      "node": 80,
+      "magnitude": 0.15150656249999994,
+      "detail": "random"
+    },
+    {
+      "step": 90,
+      "kind": "damage",
+      "node": 99,
+      "magnitude": 0.15000000000000002,
+      "detail": "random"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 19,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 61,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 90,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=91"
+    },
+    {
+      "step": 91,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.15074999999999994,
+      "detail": "random"
+    },
+    {
+      "step": 91,
+      "kind": "damage",
+      "node": 10,
+      "magnitude": 0.15075375000000002,
+      "detail": "random"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 75,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 81,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 91,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=92"
+    },
+    {
+      "step": 92,
+      "kind": "damage",
+      "node": 0,
+      "magnitude": 0.15113065312499996,
+      "detail": "random"
+    },
+    {
+      "step": 92,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.15113630624999996,
+      "detail": "random"
+    },
+    {
+      "step": 92,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15112499999999995,
+      "detail": "random"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 19,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 81,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 92,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=93"
+    },
+    {
+      "step": 93,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.15075375000000002,
+      "detail": "random"
+    },
+    {
+      "step": 93,
+      "kind": "damage",
+      "node": 62,
+      "magnitude": 0.15056461997460935,
+      "detail": "random"
+    },
+    {
+      "step": 93,
+      "kind": "damage",
+      "node": 70,
+      "magnitude": 0.15226130156249995,
+      "detail": "random"
+    },
+    {
+      "step": 93,
+      "kind": "damage",
+      "node": 77,
+      "magnitude": 0.15056460937499994,
+      "detail": "random"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 61,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 74,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 93,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=94"
+    },
+    {
+      "step": 94,
+      "kind": "damage",
+      "node": 55,
+      "magnitude": 0.15056249999999993,
+      "detail": "random"
+    },
+    {
+      "step": 94,
+      "kind": "damage",
+      "node": 76,
+      "magnitude": 0.15112711728515626,
+      "detail": "random"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 10,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 55,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 77,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 81,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 94,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=95"
+    },
+    {
+      "step": 95,
+      "kind": "damage",
+      "node": 1,
+      "magnitude": 0.15150565326562493,
+      "detail": "random"
+    },
+    {
+      "step": 95,
+      "kind": "damage",
+      "node": 37,
+      "magnitude": 0.15056460937499994,
+      "detail": "random"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 10,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 43,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 56,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 60,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 78,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 95,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=96"
+    },
+    {
+      "step": 96,
+      "kind": "damage",
+      "node": 53,
+      "magnitude": 0.15169175042028815,
+      "detail": "random"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 12,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 53,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 79,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 96,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 96,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=97"
+    },
+    {
+      "step": 97,
+      "kind": "damage",
+      "node": 45,
+      "magnitude": 0.1516959454101563,
+      "detail": "random"
+    },
+    {
+      "step": 97,
+      "kind": "damage",
+      "node": 64,
+      "magnitude": 0.15056672666015625,
+      "detail": "random"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 22,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 53,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 97,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 97,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=98"
+    },
+    {
+      "step": 98,
+      "kind": "damage",
+      "node": 46,
+      "magnitude": 0.15169596917028805,
+      "detail": "random"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 10,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 30,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 44,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 70,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 76,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 80,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 98,
+      "kind": "adaptation_scheduled",
+      "node": 99,
+      "magnitude": 0.25,
+      "detail": "due=99"
+    },
+    {
+      "step": 99,
+      "kind": "damage",
+      "node": 12,
+      "magnitude": 0.15112499999999995,
+      "detail": "random"
+    },
+    {
+      "step": 99,
+      "kind": "damage",
+      "node": 74,
+      "magnitude": 0.15169173459997554,
+      "detail": "random"
+    },
+    {
+      "step": 99,
+      "kind": "damage",
+      "node": 77,
+      "magnitude": 0.15113133606481932,
+      "detail": "random"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 1,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 36,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 39,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 45,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 62,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 64,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 73,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 76,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 77,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    },
+    {
+      "step": 99,
+      "kind": "adaptation_scheduled",
+      "node": 83,
+      "magnitude": 0.25,
+      "detail": "due=100"
+    }
+  ]
+}

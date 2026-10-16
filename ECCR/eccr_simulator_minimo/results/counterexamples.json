@@ -1,0 +1,301 @@
+{
+  "counterexamples": [
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.0,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5934145713575736
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.0,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5882914763961355
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.0,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5462384766863139
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.02,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5934145713575736
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.02,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5882914763961355
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.02,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5462384766863139
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.08,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5849618844794762
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.08,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5806517685073299
+    },
+    {
+      "parameters": {
+        "delay": 0,
+        "cost": 0.08,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5402837228784632
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.0,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5471135619984276
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.0,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5316846825391075
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.0,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5118142316751493
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.02,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5471135619984276
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.02,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5316846825391075
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.02,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5118142316751493
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.08,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5471135619984276
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.08,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5296061059244941
+    },
+    {
+      "parameters": {
+        "delay": 2,
+        "cost": 0.08,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5089055639544849
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.0,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5410415497482444
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.0,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5232770965001196
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.0,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.48799114775477104
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.02,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5410415497482444
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.02,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5232770965001196
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.02,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.48799114775477104
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.08,
+        "damage_coupling": 0.0
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5410415497482444
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.08,
+        "damage_coupling": 0.3
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.5232770965001196
+    },
+    {
+      "parameters": {
+        "delay": 5,
+        "cost": 0.08,
+        "damage_coupling": 0.8
+      },
+      "contradictions": 10,
+      "runs": 10,
+      "collapse_probability": 0.0,
+      "mean_R_star": 0.48799114775477104
+    }
+  ]
+}

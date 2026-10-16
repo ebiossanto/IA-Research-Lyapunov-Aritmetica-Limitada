@@ -1,0 +1,72 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 1095,
+    "sha256": "d4beb4dfd4860a0d786641b4b1a2c3a495e0b7aafeb97b750fb07ed16049caaa"
+  },
+  {
+    "file": "TEST_REPORT.txt",
+    "bytes": 314,
+    "sha256": "5268ca2fed1af4d89a5e96e28ba5bd43786d31992995fd971cb9a0e9e8fd359b"
+  },
+  {
+    "file": "eccr/__init__.py",
+    "bytes": 223,
+    "sha256": "a611f3bafd6866a3a26eb4a8e12c35548e8e802357fc7625c7d1aa3f97f11cf8"
+  },
+  {
+    "file": "eccr/calibration.py",
+    "bytes": 3548,
+    "sha256": "4d94a1fb7142dd8d4852e9497d4ea209a6e47bfd74d715113168bc3f2bbe320a"
+  },
+  {
+    "file": "eccr/cli.py",
+    "bytes": 1078,
+    "sha256": "b0c376cf1af5943a26fe00fc2c77aa177be6f4e108680a96ff618785b1c6d624"
+  },
+  {
+    "file": "eccr/config.py",
+    "bytes": 955,
+    "sha256": "70966392dc06186add4c21452f9f24fc97c0d3ee753ca7810d43959cf0f391a3"
+  },
+  {
+    "file": "eccr/margin.py",
+    "bytes": 1902,
+    "sha256": "7dfd2bfb89f25c7abbd0aa04aa4834cdc68ec569f035881a7433de290bf19df5"
+  },
+  {
+    "file": "eccr/simulation.py",
+    "bytes": 2889,
+    "sha256": "d9fc9129ffb6f2f8caf3dc9e410a9545bd19bba4962014c705cffe5b1c6f8249"
+  },
+  {
+    "file": "eccr/topology.py",
+    "bytes": 537,
+    "sha256": "bbaf91998b8f71a601cbf61300acb6320e2f6f5e1e6cb11e796d05439de678ba"
+  },
+  {
+    "file": "pyproject.toml",
+    "bytes": 193,
+    "sha256": "5e87b098180b7dc581fd309224f0bcb457fe48a0df285f98987b9bd01ea2b2b2"
+  },
+  {
+    "file": "results/CALIBRATION_NOTE.md",
+    "bytes": 308,
+    "sha256": "f791519e2b0b440b5d2c5f3d3677b73cd9e9a9fcc79b7c246396e8205144fefc"
+  },
+  {
+    "file": "results/calibrated_weights.json",
+    "bytes": 291,
+    "sha256": "f9f51d852d1f1d5b41d7402bcd588f06a39ebf640eaca3dc4bf0a040f2901e6c"
+  },
+  {
+    "file": "results/calibration.json",
+    "bytes": 2229,
+    "sha256": "2f4d6dd8c67385fc2b3e7147aa691cea2a8614927bb3ed646d7737824ea18c3e"
+  },
+  {
+    "file": "tests/test_calibration.py",
+    "bytes": 1029,
+    "sha256": "dc945be6a330731a95b8f3107946e1a6bcd7d49bb554108c7d23378834df1fd4"
+  }
+]

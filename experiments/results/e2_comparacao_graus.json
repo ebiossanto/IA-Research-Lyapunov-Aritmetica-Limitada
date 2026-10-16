@@ -1,0 +1,290 @@
+{
+  "experimento": "E2_comparacao_graus",
+  "python": "3.12.10",
+  "resultados": {
+    "correlacoes": {
+      "bits_vs_drat": 0.3572790274164905,
+      "bits_vs_ns": null,
+      "clausulas_vs_drat": 0.9380889194806443,
+      "grau_vs_drat": 0.4101581953409565,
+      "grau_vs_ns": null
+    },
+    "leitura": "Etapa 1 do Caminho 1: comparação empírica entre a complecidade \ndo Nullstellensatz (grau do ideal algébrico) e a complexidade \ndas provas DRAT (SAT), bem como o grau do certificado de Lyapunov. \nObjetivo: medir o 'gap' de tradução entre teorias lógicas.",
+    "n_pontos": 10,
+    "resultados": [
+      {
+        "cert_bits": 4,
+        "cert_nz": 4,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "mean_clausulas": 185.0,
+        "mean_drat": 650.0,
+        "n": 4,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 153,
+            "drat_linhas": 519,
+            "sat": "UNSAT",
+            "variaveis_cnf": 16
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 217,
+            "drat_linhas": 781,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          }
+        ]
+      },
+      {
+        "cert_bits": 5,
+        "cert_nz": 5,
+        "familia": "descendente_g1",
+        "grau_lyapunov": 1,
+        "mean_clausulas": 431.0,
+        "mean_drat": 1975.5,
+        "n": 5,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 351,
+            "drat_linhas": 1579,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 511,
+            "drat_linhas": 2372,
+            "sat": "UNSAT",
+            "variaveis_cnf": 25
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "votacao",
+        "grau_lyapunov": null,
+        "mean_clausulas": 185.0,
+        "mean_drat": 625.5,
+        "n": 4,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 153,
+            "drat_linhas": 530,
+            "sat": "SAT",
+            "variaveis_cnf": 16
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 217,
+            "drat_linhas": 721,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          }
+        ]
+      },
+      {
+        "cert_bits": 10,
+        "cert_nz": 10,
+        "familia": "votacao",
+        "grau_lyapunov": 2,
+        "mean_clausulas": 431.0,
+        "mean_drat": 1829.0,
+        "n": 5,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 351,
+            "drat_linhas": 1501,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 511,
+            "drat_linhas": 2157,
+            "sat": "UNSAT",
+            "variaveis_cnf": 25
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "aca110",
+        "grau_lyapunov": null,
+        "mean_clausulas": 185.0,
+        "mean_drat": 582.5,
+        "n": 4,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 153,
+            "drat_linhas": 503,
+            "sat": "SAT",
+            "variaveis_cnf": 16
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 217,
+            "drat_linhas": 662,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "aca110",
+        "grau_lyapunov": null,
+        "mean_clausulas": 431.0,
+        "mean_drat": 1767.0,
+        "n": 5,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 351,
+            "drat_linhas": 1435,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 511,
+            "drat_linhas": 2099,
+            "sat": "UNSAT",
+            "variaveis_cnf": 25
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "aleatoria",
+        "grau_lyapunov": null,
+        "mean_clausulas": 185.0,
+        "mean_drat": 535.5,
+        "n": 4,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 153,
+            "drat_linhas": 485,
+            "sat": "SAT",
+            "variaveis_cnf": 16
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 217,
+            "drat_linhas": 586,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "aleatoria",
+        "grau_lyapunov": null,
+        "mean_clausulas": 431.0,
+        "mean_drat": 1326.5,
+        "n": 5,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 351,
+            "drat_linhas": 1108,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 511,
+            "drat_linhas": 1545,
+            "sat": "UNSAT",
+            "variaveis_cnf": 25
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "contagem",
+        "grau_lyapunov": null,
+        "mean_clausulas": 185.0,
+        "mean_drat": 781.5,
+        "n": 4,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 153,
+            "drat_linhas": 633,
+            "sat": "SAT",
+            "variaveis_cnf": 16
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 217,
+            "drat_linhas": 930,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          }
+        ]
+      },
+      {
+        "cert_bits": 0,
+        "cert_nz": 0,
+        "familia": "contagem",
+        "grau_lyapunov": null,
+        "mean_clausulas": 431.0,
+        "mean_drat": 2245.5,
+        "n": 5,
+        "ns_grade": null,
+        "ns_sucesso": false,
+        "periodos_dr": [
+          {
+            "N": 2,
+            "clausulas_cnf": 351,
+            "drat_linhas": 1849,
+            "sat": "UNSAT",
+            "variaveis_cnf": 20
+          },
+          {
+            "N": 3,
+            "clausulas_cnf": 511,
+            "drat_linhas": 2642,
+            "sat": "UNSAT",
+            "variaveis_cnf": 25
+          }
+        ]
+      }
+    ]
+  },
+  "seed": 20261015,
+  "timestamp_utc": "2026-10-15T21:47:01+00:00",
+  "versao": "1.0.0"
+}

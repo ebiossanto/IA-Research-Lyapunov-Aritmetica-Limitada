@@ -1,0 +1,8 @@
+{
+  "nodes": 100,
+  "topology": "modular",
+  "damage_mode": "correlated",
+  "steps": 200,
+  "seed": 42,
+  "note": "Exemplo documental; a CLI expõe os parâmetros principais. Use a API Python para todos os campos."
+}

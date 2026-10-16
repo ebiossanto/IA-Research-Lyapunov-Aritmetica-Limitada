@@ -1,0 +1,56 @@
+{
+  "protocol": "leave-one-topology-family-out",
+  "held_out_topology": "grid",
+  "training_topologies": [
+    "random",
+    "modular"
+  ],
+  "strict_separation": true,
+  "weights": {
+    "rate_balance": 9.293937765875853,
+    "health_reserve": 0.1366205176043338,
+    "resource_reserve": 0.0018879032188879033,
+    "adaptation_delay": 0.026774492128265024,
+    "damage_anisotropy": 0.05897064869089737,
+    "adaptation_cost": 0.004630665809814052,
+    "intercept": 0.028169025582459623
+  },
+  "train": {
+    "balanced_accuracy": 0.9891392648461721,
+    "accuracy": 0.9885386819484241,
+    "sensitivity_resilient": 0.9933035714285714,
+    "specificity_collapse": 0.9849749582637729,
+    "tp": 445,
+    "tn": 590,
+    "fp": 9,
+    "fn": 3,
+    "n": 1047
+  },
+  "external_validation": {
+    "balanced_accuracy": 0.9981060606060606,
+    "accuracy": 0.9977924944812362,
+    "sensitivity_resilient": 1.0,
+    "specificity_collapse": 0.9962121212121212,
+    "tp": 189,
+    "tn": 263,
+    "fp": 1,
+    "fn": 0,
+    "n": 453
+  },
+  "default_external_validation": {
+    "balanced_accuracy": 0.9841269841269842,
+    "accuracy": 0.9867549668874173,
+    "sensitivity_resilient": 0.9682539682539683,
+    "specificity_collapse": 1.0,
+    "tp": 183,
+    "tn": 264,
+    "fp": 0,
+    "fn": 6,
+    "n": 453
+  },
+  "train_size": 1047,
+  "external_size": 453,
+  "seed_train_base": 20261015,
+  "seed_external_base": 40261015,
+  "warning": "Validação externa relativa ao gerador ECCR; não equivale a validação em dados reais."
+}

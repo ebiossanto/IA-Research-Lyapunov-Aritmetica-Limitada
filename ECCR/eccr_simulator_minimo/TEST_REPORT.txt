@@ -1,0 +1,10 @@
+test_bounds_and_series (test_simulator.TestECCR.test_bounds_and_series) ... ok
+test_damage_without_adaptation (test_simulator.TestECCR.test_damage_without_adaptation) ... ok
+test_determinism (test_simulator.TestECCR.test_determinism) ... ok
+test_json_export (test_simulator.TestECCR.test_json_export) ... ok
+test_monte_carlo (test_simulator.TestECCR.test_monte_carlo) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.059s
+
+OK

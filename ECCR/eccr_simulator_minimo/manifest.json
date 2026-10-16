@@ -1,0 +1,82 @@
+[
+  {
+    "file": "LICENSE.txt",
+    "bytes": 421,
+    "sha256": "3d77e5288dc4960eeeb15837b525ec5314840197f172e8ba42d987c5f746cd78"
+  },
+  {
+    "file": "README.md",
+    "bytes": 2333,
+    "sha256": "87c4522929f7fedd4fe8c20f487c6d709e3a408ae3a671341d04fb22a7734f97"
+  },
+  {
+    "file": "TEST_REPORT.txt",
+    "bytes": 473,
+    "sha256": "2ae9c5dbd85496111d7ba098dc6cb809b76d5188964b059237ca9b1b59bd3267"
+  },
+  {
+    "file": "eccr/__init__.py",
+    "bytes": 216,
+    "sha256": "c57e4d31c912846a050fff5f2861ee6157e0d959436719be78ce6987ae6711db"
+  },
+  {
+    "file": "eccr/cli.py",
+    "bytes": 1684,
+    "sha256": "9202f4cf99129b6899d68d983e830e3e59a6ba90a184f0ef6690aa4c01b10d11"
+  },
+  {
+    "file": "eccr/config.py",
+    "bytes": 2052,
+    "sha256": "59629057a035c48f5a5cdec8e7c7c1d574864fe44e49bfd4de94835df950ef14"
+  },
+  {
+    "file": "eccr/events.py",
+    "bytes": 266,
+    "sha256": "a3ab747cbe6b5e2a40c8421dded7524d80cc2a31a1f70c1cc326065116e11c23"
+  },
+  {
+    "file": "eccr/metrics.py",
+    "bytes": 1258,
+    "sha256": "db4ab2f7046cf1eb98f5f9e8ca8484be9c931b3956f986f857077ecc7ce650ee"
+  },
+  {
+    "file": "eccr/monte_carlo.py",
+    "bytes": 2197,
+    "sha256": "1a6aecab3c502da97b9f78245c7979709c8a9b3ad6561a19f62f57bdae2e59b2"
+  },
+  {
+    "file": "eccr/simulation.py",
+    "bytes": 7016,
+    "sha256": "d68079b9af7f990f010433ebc3080811237bdcc1a49f9022d3f5809441bb9ec4"
+  },
+  {
+    "file": "eccr/topology.py",
+    "bytes": 1911,
+    "sha256": "7e4a97caba7f7521abf840b45b4c7163b55fe2498af36a291b16d83e461dc61d"
+  },
+  {
+    "file": "examples/config_example.json",
+    "bytes": 216,
+    "sha256": "94e67137126c957948634f0b73d52b8e639f522e07fb3afb3f1039cec25d8d22"
+  },
+  {
+    "file": "pyproject.toml",
+    "bytes": 414,
+    "sha256": "ca6dbe57d90e696a6e641cb1eba610e73f13a36da23a0e0f4996b8a25009254b"
+  },
+  {
+    "file": "results/sample_monte_carlo.json",
+    "bytes": 3428,
+    "sha256": "18dd8451164a6a2a5d4c00633de989da0eccc255551e71284f8fa299b544beb3"
+  },
+  {
+    "file": "results/sample_single.json",
+    "bytes": 26765,
+    "sha256": "4449efc07ac39024f6a97b4c0a8e86ac57e5912840b502026af7798f92284e64"
+  },
+  {
+    "file": "tests/test_simulator.py",
+    "bytes": 1844,
+    "sha256": "8e936edc83e97da4c5ad4d82b4b5e0a66e5363bf7a356015eae4ce1a08c02e0c"
+  }
+]

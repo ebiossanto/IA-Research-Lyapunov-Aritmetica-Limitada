@@ -1,0 +1,87 @@
+[
+  {
+    "file": "README.md",
+    "sha256": "dd1003f3e3936e27e8474560348e73f6733e6c2199b0cde16ee33039d4b90dc3",
+    "bytes": 1374
+  },
+  {
+    "file": "TEST_REPORT.txt",
+    "sha256": "5268ca2fed1af4d89a5e96e28ba5bd43786d31992995fd971cb9a0e9e8fd359b",
+    "bytes": 314
+  },
+  {
+    "file": "eccr/__init__.py",
+    "sha256": "6fd0a926c504a0366a94425c876ba8d4773ab04b01c70836c4500b6d861aa034",
+    "bytes": 223
+  },
+  {
+    "file": "eccr/calibration.py",
+    "sha256": "3058d390a7ad924d3630c29729331cab9dbe565d17facf7cad744dde601be1d6",
+    "bytes": 4640
+  },
+  {
+    "file": "eccr/cli.py",
+    "sha256": "91ae2cdd0275680d5f719f1da7d335272c8a2c4ddfefb1ad210bf0062e339850",
+    "bytes": 1114
+  },
+  {
+    "file": "eccr/config.py",
+    "sha256": "70966392dc06186add4c21452f9f24fc97c0d3ee753ca7810d43959cf0f391a3",
+    "bytes": 955
+  },
+  {
+    "file": "eccr/margin.py",
+    "sha256": "7dfd2bfb89f25c7abbd0aa04aa4834cdc68ec569f035881a7433de290bf19df5",
+    "bytes": 1902
+  },
+  {
+    "file": "eccr/simulation.py",
+    "sha256": "d9fc9129ffb6f2f8caf3dc9e410a9545bd19bba4962014c705cffe5b1c6f8249",
+    "bytes": 2889
+  },
+  {
+    "file": "eccr/topology.py",
+    "sha256": "bbaf91998b8f71a601cbf61300acb6320e2f6f5e1e6cb11e796d05439de678ba",
+    "bytes": 537
+  },
+  {
+    "file": "pyproject.toml",
+    "sha256": "9223eb5f5c266d4ae1a1ba553465fd8f473c569abc4cde0d60a8d6ea99cdf2cc",
+    "bytes": 193
+  },
+  {
+    "file": "results/CALIBRATION_NOTE.md",
+    "sha256": "f791519e2b0b440b5d2c5f3d3677b73cd9e9a9fcc79b7c246396e8205144fefc",
+    "bytes": 308
+  },
+  {
+    "file": "results/RELATORIO_VALIDACAO_EXTERNA.md",
+    "sha256": "01e13722b72d74b62445b9ae67519e231184e61a28395da0937ea4c8f528dc2e",
+    "bytes": 928
+  },
+  {
+    "file": "results/calibrated_weights.json",
+    "sha256": "f9f51d852d1f1d5b41d7402bcd588f06a39ebf640eaca3dc4bf0a040f2901e6c",
+    "bytes": 291
+  },
+  {
+    "file": "results/calibration.json",
+    "sha256": "2f4d6dd8c67385fc2b3e7147aa691cea2a8614927bb3ed646d7737824ea18c3e",
+    "bytes": 2229
+  },
+  {
+    "file": "results/external_grid.json",
+    "sha256": "3a7cc2fa42d77ef1da891d78dc88004f2aec0411a59eb0058b836bda31dea37e",
+    "bytes": 1511
+  },
+  {
+    "file": "results/external_grid_stdout.txt",
+    "sha256": "7cb0caf9bd163e603c0ab5691ce51491786a86a5df74b95397bb3170479ef96e",
+    "bytes": 1512
+  },
+  {
+    "file": "tests/test_calibration.py",
+    "sha256": "dc945be6a330731a95b8f3107946e1a6bcd7d49bb554108c7d23378834df1fd4",
+    "bytes": 1029
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "artefatos": [
+    {
+      "arquivo": "counterexamples.json",
+      "sha256": "9a26fcf2ba406d4f3e87e05c6ad35cb01c9778d954a637f9bf4d0f80e506a19b",
+      "bytes": 6749
+    },
+    {
+      "arquivo": "com_fatores1.json",
+      "bytes": 106568,
+      "sha256": "6e169e47e2e3d617e15acc3ba01cce2242dfc1ee0c280156b4eb3c4fa33d2f2a"
+    },
+    {
+      "arquivo": "com_fatores2.json",
+      "bytes": 95331,
+      "sha256": "35071ef962c83c61ffdb87fe1aebcf0db01bc172bbd878c3326e78e23a8589a4"
+    },
+    {
+      "arquivo": "com_fatores3.json",
+      "bytes": 154293,
+      "sha256": "b70663b58dfbc1834bad25f87514bb1bbe62a2d0a5bfa7252f0b50fa0b2a8ad8"
+    },
+    {
+      "arquivo": "topology_modular100_lowdamage.json",
+      "bytes": 82012,
+      "sha256": "05e10cfd519d1293bf0b766badbdfaaebdc2add198347bf8c66f734d05d47e9b"
+    },
+    {
+      "arquivo": "topology_grid100_adapt.json",
+      "bytes": 147494,
+      "sha256": "3d255d532b6c17a829efe40e05956ec69bf97398e1e23761022270167b7ae9ed"
+    },
+    {
+      "arquivo": "topology_random200_adapt.json",
+      "bytes": 173526,
+      "sha256": "7327406dac383a1a6675c360f39316ad3351fc5ac19da98eac17fd83caf4827c"
+    }
+  ]
+}

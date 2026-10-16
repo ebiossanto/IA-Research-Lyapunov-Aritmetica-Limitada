@@ -1,0 +1,85 @@
+{
+  "calibration_config": {
+    "train_runs_per_scenario": 2,
+    "validation_runs_per_scenario": 1,
+    "random_candidates": 80,
+    "seed": 20261015,
+    "topologies": [
+      "grid",
+      "random",
+      "modular"
+    ],
+    "damage_modes": [
+      "random",
+      "targeted",
+      "correlated"
+    ]
+  },
+  "base_config": {
+    "nodes": 80,
+    "topology": "modular",
+    "edge_probability": 0.07,
+    "modules": 4,
+    "inter_module_probability": 0.01,
+    "initial_health": 1.0,
+    "functional_threshold": 0.45,
+    "damage_probability": 0.05,
+    "damage_intensity": 0.2,
+    "damage_mode": "random",
+    "adaptation_probability": 0.08,
+    "adaptation_intensity": 0.15,
+    "adaptation_delay": 1,
+    "adaptation_cost": 0.015,
+    "neighbor_damage_coupling": 0.18,
+    "neighbor_adaptation_coupling": 0.12,
+    "resource_budget": 20.0,
+    "steps": 120,
+    "collapse_fraction": 0.35,
+    "seed": 42
+  },
+  "weights": {
+    "rate_balance": 0.5566402317088984,
+    "health_reserve": 0.1613161816873485,
+    "resource_reserve": 0.0061743200120626665,
+    "adaptation_delay": 0.11369804202892185,
+    "damage_anisotropy": 0.1506321729703185,
+    "adaptation_cost": 0.000547831194384134,
+    "intercept": 0.003266911941646425
+  },
+  "train": {
+    "balanced_accuracy": 0.9794768381692602,
+    "accuracy": 0.9831560283687943,
+    "sensitivity_resilient": 0.9604395604395605,
+    "specificity_collapse": 0.9985141158989599,
+    "tp": 437,
+    "tn": 672,
+    "fp": 1,
+    "fn": 18,
+    "n": 1128
+  },
+  "validation": {
+    "balanced_accuracy": 0.980349344978166,
+    "accuracy": 0.9840425531914894,
+    "sensitivity_resilient": 0.9606986899563319,
+    "specificity_collapse": 1.0,
+    "tp": 220,
+    "tn": 335,
+    "fp": 0,
+    "fn": 9,
+    "n": 564
+  },
+  "default_validation": {
+    "balanced_accuracy": 0.9723065893241217,
+    "accuracy": 0.9769503546099291,
+    "sensitivity_resilient": 0.9475982532751092,
+    "specificity_collapse": 0.9970149253731343,
+    "tp": 217,
+    "tn": 334,
+    "fp": 1,
+    "fn": 12,
+    "n": 564
+  },
+  "train_size": 1128,
+  "validation_size": 564,
+  "method": "Monte Carlo estratificado por cenários + busca aleatória; seleção por balanced accuracy; validação com sementes separadas"
+}

@@ -1,0 +1,9 @@
+{
+  "rate_balance": 0.5566402317088984,
+  "health_reserve": 0.1613161816873485,
+  "resource_reserve": 0.0061743200120626665,
+  "adaptation_delay": 0.11369804202892185,
+  "damage_anisotropy": 0.1506321729703185,
+  "adaptation_cost": 0.000547831194384134,
+  "intercept": 0.003266911941646425
+}

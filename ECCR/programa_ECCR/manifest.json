@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01_Programa_ECCR.docx",
+    "sha256": "b73650b73269117c82f4cc95b6e453f4124c482095e3a038ff575f3b2ec70c0f",
+    "bytes": 42896
+  },
+  {
+    "file": "02_Registro_de_Hipoteses.docx",
+    "sha256": "9bb3190e16419b3d7634bd76c6d33755dd1627c62bff04c7c424e0763b24b60a",
+    "bytes": 38726
+  },
+  {
+    "file": "03_Plano_Experimental_e_Roadmap.docx",
+    "sha256": "6bfc19e2f4c5a52d07bc7198bf471fad27492775a3d462bb6b1516f9913be868",
+    "bytes": 38588
+  },
+  {
+    "file": "MAPA_DE_TRABALHOS.md",
+    "sha256": "1782e4de6303cedd132e62a48e8e19754c42ed792fe61358ca2060021e96a076",
+    "bytes": 598
+  },
+  {
+    "file": "README.md",
+    "sha256": "a2fd9d7e8ccfe9bc342a925ab92cce6d4dc946c10a0b1771a8400e297b9296bb",
+    "bytes": 649
+  },
+  {
+    "file": "REFERENCIAS.md",
+    "sha256": "c7174959f94e3408254e5429cb53f13b3e13f9948ea4f05b39cf50146626943e",
+    "bytes": 453
+  }
+]

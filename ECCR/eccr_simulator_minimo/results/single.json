@@ -1,0 +1,2416 @@
+{
+  "config": {
+    "nodes": 50,
+    "topology": "modular",
+    "edge_probability": 0.06,
+    "modules": 4,
+    "inter_module_probability": 0.008,
+    "initial_health": 1.0,
+    "functional_threshold": 0.45,
+    "damage_probability": 0.05,
+    "damage_intensity": 0.2,
+    "damage_mode": "correlated",
+    "adaptation_probability": 0.08,
+    "adaptation_intensity": 0.15,
+    "adaptation_delay": 1,
+    "adaptation_cost": 0.015,
+    "neighbor_damage_coupling": 0.18,
+    "neighbor_adaptation_coupling": 0.12,
+    "resource_budget": 25.0,
+    "steps": 50,
+    "collapse_fraction": 0.35,
+    "recovery_window": 15,
+    "seed": 20261015
+  },
+  "summary": {
+    "lambda_damage": 0.008090958766258058,
+    "lambda_adapt": 0.0042581055123616434,
+    "R_star": 0.5262794726033379,
+    "damage_trend": -2.3280808587417616e-07,
+    "adaptation_trend": 6.940403627355046e-05,
+    "final_mean_health": 0.8083573373051793,
+    "final_functional_fraction": 0.9,
+    "minimum_functional_fraction": 0.86,
+    "area_of_functional_loss": 2.5400000000000005,
+    "first_collapse_step": null,
+    "collapsed": false,
+    "recovery_time": 0,
+    "resource_remaining": 13.124736219095947,
+    "event_count": 267,
+    "edge_count": 40,
+    "limiar_R_star_supported": false
+  },
+  "timeseries": [
+    {
+      "step": 0,
+      "mean_health": 0.992,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0,
+      "resource": 25.0,
+      "damage_concentration_gini": 0.96
+    },
+    {
+      "step": 1,
+      "mean_health": 0.9840000000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0,
+      "resource": 25.0,
+      "damage_concentration_gini": 0.9199999999999999
+    },
+    {
+      "step": 2,
+      "mean_health": 0.976,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008000000000000113,
+      "adaptation": 0.0,
+      "resource": 25.0,
+      "damage_concentration_gini": 0.8799999999999999
+    },
+    {
+      "step": 3,
+      "mean_health": 0.9740000000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.006000000000000085,
+      "resource": 24.67,
+      "damage_concentration_gini": 0.8676923076923075
+    },
+    {
+      "step": 4,
+      "mean_health": 0.966,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008000000000000113,
+      "adaptation": 0.0,
+      "resource": 24.67,
+      "damage_concentration_gini": 0.8282352941176472
+    },
+    {
+      "step": 5,
+      "mean_health": 0.9639279999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008071999999999946,
+      "adaptation": 0.005999999999999943,
+      "resource": 24.340000000000003,
+      "damage_concentration_gini": 0.813666001330672
+    },
+    {
+      "step": 6,
+      "mean_health": 0.956928,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0010000000000000852,
+      "resource": 24.275000000000002,
+      "damage_concentration_gini": 0.782191679049034
+    },
+    {
+      "step": 7,
+      "mean_health": 0.954856,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008072000000000088,
+      "adaptation": 0.006000000000000085,
+      "resource": 23.945000000000004,
+      "damage_concentration_gini": 0.7672833599149389
+    },
+    {
+      "step": 8,
+      "mean_health": 0.9466760000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008179999999999979,
+      "adaptation": 0.0,
+      "resource": 23.945000000000004,
+      "damage_concentration_gini": 0.7763363588628007
+    },
+    {
+      "step": 9,
+      "mean_health": 0.9426760000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008000000000000113,
+      "adaptation": 0.0040000000000000565,
+      "resource": 23.715000000000003,
+      "damage_concentration_gini": 0.7320089316865539
+    },
+    {
+      "step": 10,
+      "mean_health": 0.9346760000000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0,
+      "resource": 23.715000000000003,
+      "damage_concentration_gini": 0.692573632967975
+    },
+    {
+      "step": 11,
+      "mean_health": 0.926532,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008144000000000063,
+      "adaptation": 0.0,
+      "resource": 23.715000000000003,
+      "damage_concentration_gini": 0.6886339630859692
+    },
+    {
+      "step": 12,
+      "mean_health": 0.9245319999999999,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.005999999999999943,
+      "resource": 23.385000000000005,
+      "damage_concentration_gini": 0.6756845285418986
+    },
+    {
+      "step": 13,
+      "mean_health": 0.9224047040000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008127295999999973,
+      "adaptation": 0.006000000000000085,
+      "resource": 23.055000000000007,
+      "damage_concentration_gini": 0.6733006165734585
+    },
+    {
+      "step": 14,
+      "mean_health": 0.9261167040000001,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.00828800000000001,
+      "adaptation": 0.012000000000000028,
+      "resource": 22.39500000000001,
+      "damage_concentration_gini": 0.7157893464850298
+    },
+    {
+      "step": 15,
+      "mean_health": 0.919116704,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008000000000000113,
+      "adaptation": 0.0010000000000000852,
+      "resource": 22.33000000000001,
+      "damage_concentration_gini": 0.6861081981624486
+    },
+    {
+      "step": 16,
+      "mean_health": 0.920874976,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008241727999999995,
+      "adaptation": 0.01,
+      "resource": 21.77000000000001,
+      "damage_concentration_gini": 0.701349835419955
+    },
+    {
+      "step": 17,
+      "mean_health": 0.915726740672,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.008184235328000113,
+      "adaptation": 0.00303600000000003,
+      "resource": 21.588200000000008,
+      "damage_concentration_gini": 0.7093431794602301
+    },
+    {
+      "step": 18,
+      "mean_health": 0.916546092672,
+      "functional_fraction": 1.0,
+      "failed_fraction": 0.0,
+      "damage": 0.00818064800000002,
+      "adaptation": 0.009000000000000057,
+      "resource": 21.09320000000001,
+      "damage_concentration_gini": 0.7130361285700397
+    },
+    {
+      "step": 19,
+      "mean_health": 0.910197189108096,
+      "functional_fraction": 0.98,
+      "failed_fraction": 0.020000000000000018,
+      "damage": 0.00834890356390403,
+      "adaptation": 0.0020000000000000282,
+      "resource": 20.963200000000008,
+      "damage_concentration_gini": 0.7325359559586799
+    },
+    {
+      "step": 20,
+      "mean_health": 0.906136749332096,
+      "functional_fraction": 0.98,
+      "failed_fraction": 0.020000000000000018,
+      "damage": 0.008060439775999982,
+      "adaptation": 0.003999999999999915,
+      "resource": 20.733200000000007,
+      "damage_concentration_gini": 0.7108506092505587
+    },
+    {
+      "step": 21,
+      "mean_health": 0.8986527948484258,
+      "functional_fraction": 0.98,
+      "failed_fraction": 0.020000000000000018,
+      "damage": 0.008628530483670148,
+      "adaptation": 0.0011445759999999439,
+      "resource": 20.660971200000006,
+      "damage_concentration_gini": 0.7325501726306498
+    },
+    {
+      "step": 22,
+      "mean_health": 0.9006167948484257,
+      "functional_fraction": 0.98,
+      "failed_fraction": 0.020000000000000018,
+      "damage": 0.00803600000000003,
+      "adaptation": 0.01,
+      "resource": 20.100971200000007,
+      "damage_concentration_gini": 0.7142596981331228
+    },
+    {
+      "step": 23,
+      "mean_health": 0.8924459010244257,
+      "functional_fraction": 0.96,
+      "failed_fraction": 0.040000000000000036,
+      "damage": 0.00817089382399999,
+      "adaptation": 0.0,
+      "resource": 20.100971200000007,
+      "damage_concentration_gini": 0.7253946970205567
+    },
+    {
+      "step": 24,
+      "mean_health": 0.8899940595948292,
+      "functional_fraction": 0.96,
+      "failed_fraction": 0.040000000000000036,
+      "damage": 0.008451841429596384,
+      "adaptation": 0.005999999999999943,
+      "resource": 19.77097120000001,
+      "damage_concentration_gini": 0.7354324601405058
+    },
+    {
+      "step": 25,
+      "mean_health": 0.8872954290723363,
+      "functional_fraction": 0.96,
+      "failed_fraction": 0.040000000000000036,
+      "damage": 0.008698630522493004,
+      "adaptation": 0.005999999999999943,
+      "resource": 19.44097120000001,
+      "damage_concentration_gini": 0.7523672744626675
+    },
+    {
+      "step": 26,
+      "mean_health": 0.8822858851143522,
+      "functional_fraction": 0.96,
+      "failed_fraction": 0.040000000000000036,
+      "damage": 0.008009543957983993,
+      "adaptation": 0.0029999999999999714,
+      "resource": 19.27597120000001,
+      "damage_concentration_gini": 0.7317935447864035
+    },
+    {
+      "step": 27,
+      "mean_health": 0.8740332371143522,
+      "functional_fraction": 0.96,
+      "failed_fraction": 0.040000000000000036,
+      "damage": 0.008252647999999994,
+      "adaptation": 0.0,
+      "resource": 19.27597120000001,
+      "damage_concentration_gini": 0.7306684230800344
+    },
+    {
+      "step": 28,
+      "mean_health": 0.8739442925644643,
+      "functional_fraction": 0.94,
+      "failed_fraction": 0.06000000000000005,
+      "damage": 0.008232944549887974,
+      "adaptation": 0.008144000000000063,
+      "resource": 18.823771200000014,
+      "damage_concentration_gini": 0.7548666524364276
+    },
+    {
+      "step": 29,
+      "mean_health": 0.8657495624290324,
+      "functional_fraction": 0.94,
+      "failed_fraction": 0.06000000000000005,
+      "damage": 0.008194730135431882,
+      "adaptation": 0.0,
+      "resource": 18.823771200000014,
+      "damage_concentration_gini": 0.7408651828692747
+    },
+    {
+      "step": 30,
+      "mean_health": 0.8604506530688378,
+      "functional_fraction": 0.94,
+      "failed_fraction": 0.06000000000000005,
+      "damage": 0.008298909360194529,
+      "adaptation": 0.0029999999999999714,
+      "resource": 18.658771200000015,
+      "damage_concentration_gini": 0.7371916699417338
+    },
+    {
+      "step": 31,
+      "mean_health": 0.8534506530688379,
+      "functional_fraction": 0.94,
+      "failed_fraction": 0.06000000000000005,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0010000000000000852,
+      "resource": 18.593771200000013,
+      "damage_concentration_gini": 0.7153722503636029
+    },
+    {
+      "step": 32,
+      "mean_health": 0.8522346530688379,
+      "functional_fraction": 0.94,
+      "failed_fraction": 0.06000000000000005,
+      "damage": 0.008216000000000036,
+      "adaptation": 0.007000000000000029,
+      "resource": 18.198771200000014,
+      "damage_concentration_gini": 0.7152031364042275
+    },
+    {
+      "step": 33,
+      "mean_health": 0.8436773216582512,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.008557331410586783,
+      "adaptation": 0.0,
+      "resource": 18.198771200000014,
+      "damage_concentration_gini": 0.7214689764743802
+    },
+    {
+      "step": 34,
+      "mean_health": 0.8398967690131259,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.006780552645125226,
+      "adaptation": 0.0029999999999999714,
+      "resource": 18.033771200000015,
+      "damage_concentration_gini": 0.7287783377990458
+    },
+    {
+      "step": 35,
+      "mean_health": 0.8441767690131259,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.004719999999999942,
+      "adaptation": 0.008999999999999914,
+      "resource": 17.538771200000017,
+      "damage_concentration_gini": 0.7285783596479845
+    },
+    {
+      "step": 36,
+      "mean_health": 0.8417022656851258,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.008474503327999941,
+      "adaptation": 0.005999999999999943,
+      "resource": 17.20877120000002,
+      "damage_concentration_gini": 0.7240138515118173
+    },
+    {
+      "step": 37,
+      "mean_health": 0.8333730816851259,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008329183999999969,
+      "adaptation": 0.0,
+      "resource": 17.20877120000002,
+      "damage_concentration_gini": 0.7199320462942143
+    },
+    {
+      "step": 38,
+      "mean_health": 0.8340096767560159,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008363404929110061,
+      "adaptation": 0.009000000000000057,
+      "resource": 16.71377120000002,
+      "damage_concentration_gini": 0.7115846780978252
+    },
+    {
+      "step": 39,
+      "mean_health": 0.8282347095645257,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008774967191490362,
+      "adaptation": 0.0030000000000001137,
+      "resource": 16.548771200000022,
+      "damage_concentration_gini": 0.728087043084201
+    },
+    {
+      "step": 40,
+      "mean_health": 0.8286809615965257,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008553747968000068,
+      "adaptation": 0.009000000000000057,
+      "resource": 16.053771200000025,
+      "damage_concentration_gini": 0.7402381372612985
+    },
+    {
+      "step": 41,
+      "mean_health": 0.8230456612146074,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008000000000000113,
+      "adaptation": 0.0023646996180818293,
+      "resource": 15.920536219095936,
+      "damage_concentration_gini": 0.7249242311634476
+    },
+    {
+      "step": 42,
+      "mean_health": 0.8265056612146074,
+      "functional_fraction": 0.86,
+      "failed_fraction": 0.14,
+      "damage": 0.007612000000000023,
+      "adaptation": 0.01107200000000006,
+      "resource": 15.29193621909594,
+      "damage_concentration_gini": 0.7461060171442264
+    },
+    {
+      "step": 43,
+      "mean_health": 0.8295056612146073,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.008144000000000063,
+      "adaptation": 0.011144000000000034,
+      "resource": 14.67473621909594,
+      "damage_concentration_gini": 0.7496568689650174
+    },
+    {
+      "step": 44,
+      "mean_health": 0.8269974715667927,
+      "functional_fraction": 0.86,
+      "failed_fraction": 0.14,
+      "damage": 0.008508189647814675,
+      "adaptation": 0.005999999999999943,
+      "resource": 14.344736219095942,
+      "damage_concentration_gini": 0.7350693077461077
+    },
+    {
+      "step": 45,
+      "mean_health": 0.8248665530621533,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.00813091850463934,
+      "adaptation": 0.005999999999999943,
+      "resource": 14.014736219095944,
+      "damage_concentration_gini": 0.7114391653407071
+    },
+    {
+      "step": 46,
+      "mean_health": 0.8178665530621534,
+      "functional_fraction": 0.88,
+      "failed_fraction": 0.12,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.0010000000000000852,
+      "resource": 13.949736219095945,
+      "damage_concentration_gini": 0.6901245625485106
+    },
+    {
+      "step": 47,
+      "mean_health": 0.8156868928711112,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.008179660191042189,
+      "adaptation": 0.005999999999999943,
+      "resource": 13.619736219095945,
+      "damage_concentration_gini": 0.6605067321989795
+    },
+    {
+      "step": 48,
+      "mean_health": 0.8103573373051793,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.008329555565931769,
+      "adaptation": 0.0029999999999999714,
+      "resource": 13.454736219095945,
+      "damage_concentration_gini": 0.6501985640600945
+    },
+    {
+      "step": 49,
+      "mean_health": 0.8083573373051793,
+      "functional_fraction": 0.9,
+      "failed_fraction": 0.09999999999999998,
+      "damage": 0.007999999999999972,
+      "adaptation": 0.005999999999999943,
+      "resource": 13.124736219095947,
+      "damage_concentration_gini": 0.6339612105379706
+    }
+  ],
+  "events": [
+    {
+      "step": 0,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 0,
+      "kind": "damage",
+      "node": 17,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 1,
+      "kind": "damage",
+      "node": 34,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 1,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 2,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 2,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.15,
+      "detail": "due=3"
+    },
+    {
+      "step": 2,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.15,
+      "detail": "due=3"
+    },
+    {
+      "step": 3,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 3,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 3,
+      "kind": "adaptation_applied",
+      "node": 29,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 4,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 4,
+      "kind": "damage",
+      "node": 49,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 4,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.15,
+      "detail": "due=5"
+    },
+    {
+      "step": 4,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.15,
+      "detail": "due=5"
+    },
+    {
+      "step": 5,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 5,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.2036,
+      "detail": "correlated"
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_scheduled",
+      "node": 4,
+      "magnitude": 0.15,
+      "detail": "due=6"
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 5,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 6,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 6,
+      "kind": "damage",
+      "node": 25,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.15,
+      "detail": "due=7"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.15,
+      "detail": "due=7"
+    },
+    {
+      "step": 6,
+      "kind": "adaptation_applied",
+      "node": 4,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 7,
+      "kind": "damage",
+      "node": 40,
+      "magnitude": 0.2036,
+      "detail": "correlated"
+    },
+    {
+      "step": 7,
+      "kind": "damage",
+      "node": 46,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 7,
+      "kind": "adaptation_applied",
+      "node": 41,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 8,
+      "kind": "damage",
+      "node": 26,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 8,
+      "kind": "damage",
+      "node": 25,
+      "magnitude": 0.20179999999999998,
+      "detail": "correlated"
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_scheduled",
+      "node": 25,
+      "magnitude": 0.15,
+      "detail": "due=9"
+    },
+    {
+      "step": 8,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.15,
+      "detail": "due=9"
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 20,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "node": 21,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 9,
+      "kind": "adaptation_applied",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 9,
+      "kind": "adaptation_applied",
+      "node": 29,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 10,
+      "kind": "damage",
+      "node": 35,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 10,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 11,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.20479999999999998,
+      "detail": "correlated"
+    },
+    {
+      "step": 11,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.20240000000000002,
+      "detail": "correlated"
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.15,
+      "detail": "due=12"
+    },
+    {
+      "step": 11,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=12"
+    },
+    {
+      "step": 12,
+      "kind": "damage",
+      "node": 6,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 12,
+      "kind": "damage",
+      "node": 33,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=13"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.15,
+      "detail": "due=13"
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 12,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 13,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.2045648,
+      "detail": "correlated"
+    },
+    {
+      "step": 13,
+      "kind": "damage",
+      "node": 17,
+      "magnitude": 0.20179999999999998,
+      "detail": "correlated"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.15,
+      "detail": "due=14"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_scheduled",
+      "node": 21,
+      "magnitude": 0.15,
+      "detail": "due=14"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_scheduled",
+      "node": 25,
+      "magnitude": 0.15,
+      "detail": "due=14"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_scheduled",
+      "node": 33,
+      "magnitude": 0.15,
+      "detail": "due=14"
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 13,
+      "kind": "adaptation_applied",
+      "node": 34,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 14,
+      "kind": "damage",
+      "node": 6,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 14,
+      "kind": "damage",
+      "node": 33,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_scheduled",
+      "node": 20,
+      "magnitude": 0.15,
+      "detail": "due=15"
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_applied",
+      "node": 20,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_applied",
+      "node": 21,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_applied",
+      "node": 25,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 14,
+      "kind": "adaptation_applied",
+      "node": 33,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 15,
+      "kind": "damage",
+      "node": 16,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 15,
+      "kind": "damage",
+      "node": 18,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.15,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.15,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.15,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.15,
+      "detail": "due=16"
+    },
+    {
+      "step": 15,
+      "kind": "adaptation_applied",
+      "node": 20,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "damage",
+      "node": 31,
+      "magnitude": 0.2072288,
+      "detail": "correlated"
+    },
+    {
+      "step": 16,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.20485760000000003,
+      "detail": "correlated"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 25,
+      "magnitude": 0.15,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.15,
+      "detail": "due=17"
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 3,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 28,
+      "magnitude": 0.14999999999999997,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 16,
+      "kind": "adaptation_applied",
+      "node": 41,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.2073296,
+      "detail": "correlated"
+    },
+    {
+      "step": 17,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.2018821664,
+      "detail": "correlated"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_scheduled",
+      "node": 31,
+      "magnitude": 0.15,
+      "detail": "due=18"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.15,
+      "detail": "due=18"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_scheduled",
+      "node": 49,
+      "magnitude": 0.15,
+      "detail": "due=18"
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 25,
+      "magnitude": 0.10179999999999989,
+      "detail": ""
+    },
+    {
+      "step": 17,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 18,
+      "kind": "damage",
+      "node": 49,
+      "magnitude": 0.20183240000000002,
+      "detail": "correlated"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.15,
+      "detail": "due=19"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_scheduled",
+      "node": 35,
+      "magnitude": 0.15,
+      "detail": "due=19"
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_applied",
+      "node": 31,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_applied",
+      "node": 35,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 18,
+      "kind": "adaptation_applied",
+      "node": 49,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 19,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.2056140992,
+      "detail": "correlated"
+    },
+    {
+      "step": 19,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.21183107899520004,
+      "detail": "correlated"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 21,
+      "magnitude": 0.15,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.15,
+      "detail": "due=20"
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 3,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 19,
+      "kind": "adaptation_applied",
+      "node": 35,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.2030219888,
+      "detail": "correlated"
+    },
+    {
+      "step": 20,
+      "kind": "damage",
+      "node": 7,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_scheduled",
+      "node": 31,
+      "magnitude": 0.15,
+      "detail": "due=21"
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_applied",
+      "node": 21,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 20,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.2219994655616,
+      "detail": "correlated"
+    },
+    {
+      "step": 21,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.20942705862191363,
+      "detail": "correlated"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.15,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.15,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.15,
+      "detail": "due=22"
+    },
+    {
+      "step": 21,
+      "kind": "adaptation_applied",
+      "node": 31,
+      "magnitude": 0.05722879999999997,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.20000000000000007,
+      "detail": "correlated"
+    },
+    {
+      "step": 22,
+      "kind": "damage",
+      "node": 0,
+      "magnitude": 0.20179999999999998,
+      "detail": "correlated"
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 16,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 22,
+      "kind": "adaptation_applied",
+      "node": 42,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 23,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.20608709120000002,
+      "detail": "correlated"
+    },
+    {
+      "step": 23,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.20245760000000002,
+      "detail": "correlated"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 6,
+      "magnitude": 0.15,
+      "detail": "due=24"
+    },
+    {
+      "step": 23,
+      "kind": "adaptation_scheduled",
+      "node": 8,
+      "magnitude": 0.15,
+      "detail": "due=24"
+    },
+    {
+      "step": 24,
+      "kind": "damage",
+      "node": 17,
+      "magnitude": 0.20599025164382723,
+      "detail": "correlated"
+    },
+    {
+      "step": 24,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.21660181983599447,
+      "detail": "correlated"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 6,
+      "magnitude": 0.15,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.15,
+      "detail": "due=25"
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_applied",
+      "node": 6,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 24,
+      "kind": "adaptation_applied",
+      "node": 8,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.2146218817590703,
+      "detail": "correlated"
+    },
+    {
+      "step": 25,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.2203096443655833,
+      "detail": "correlated"
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_scheduled",
+      "node": 40,
+      "magnitude": 0.15,
+      "detail": "due=26"
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 6,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 25,
+      "kind": "adaptation_applied",
+      "node": 28,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 26,
+      "kind": "damage",
+      "node": 9,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 26,
+      "kind": "damage",
+      "node": 10,
+      "magnitude": 0.20047719789920004,
+      "detail": "correlated"
+    },
+    {
+      "step": 26,
+      "kind": "adaptation_applied",
+      "node": 40,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.20363240000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 27,
+      "kind": "damage",
+      "node": 0,
+      "magnitude": 0.20899999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 6,
+      "magnitude": 0.15,
+      "detail": "due=28"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 9,
+      "magnitude": 0.15,
+      "detail": "due=28"
+    },
+    {
+      "step": 27,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=28"
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.2049306450944,
+      "detail": "correlated"
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.20671658240000002,
+      "detail": "correlated"
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_applied",
+      "node": 6,
+      "magnitude": 0.10719999999999996,
+      "detail": ""
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_applied",
+      "node": 9,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 28,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 29,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.20782771517479037,
+      "detail": "correlated"
+    },
+    {
+      "step": 29,
+      "kind": "damage",
+      "node": 7,
+      "magnitude": 0.20190879159679997,
+      "detail": "correlated"
+    },
+    {
+      "step": 29,
+      "kind": "adaptation_scheduled",
+      "node": 49,
+      "magnitude": 0.15,
+      "detail": "due=30"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 49,
+      "magnitude": 0.20469484733577314,
+      "detail": "correlated"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.21025062067395206,
+      "detail": "correlated"
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_scheduled",
+      "node": 16,
+      "magnitude": 0.15,
+      "detail": "due=31"
+    },
+    {
+      "step": 30,
+      "kind": "adaptation_applied",
+      "node": 49,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 31,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 31,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.15,
+      "detail": "due=32"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.15,
+      "detail": "due=32"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.15,
+      "detail": "due=32"
+    },
+    {
+      "step": 31,
+      "kind": "adaptation_applied",
+      "node": 16,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.2036,
+      "detail": "correlated"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_scheduled",
+      "node": 34,
+      "magnitude": 0.15,
+      "detail": "due=33"
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_applied",
+      "node": 3,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_applied",
+      "node": 34,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 32,
+      "kind": "adaptation_applied",
+      "node": 41,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 33,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.2109069588419813,
+      "detail": "correlated"
+    },
+    {
+      "step": 33,
+      "kind": "damage",
+      "node": 7,
+      "magnitude": 0.21695961168735473,
+      "detail": "correlated"
+    },
+    {
+      "step": 33,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.15,
+      "detail": "due=34"
+    },
+    {
+      "step": 34,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.11485479401901608,
+      "detail": "correlated"
+    },
+    {
+      "step": 34,
+      "kind": "damage",
+      "node": 14,
+      "magnitude": 0.2241728382372466,
+      "detail": "correlated"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=35"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.15,
+      "detail": "due=35"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_scheduled",
+      "node": 42,
+      "magnitude": 0.15,
+      "detail": "due=35"
+    },
+    {
+      "step": 34,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 35,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.236,
+      "detail": "correlated"
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.15,
+      "detail": "due=36"
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_scheduled",
+      "node": 18,
+      "magnitude": 0.15,
+      "detail": "due=36"
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.14999999999999997,
+      "detail": ""
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 35,
+      "kind": "adaptation_applied",
+      "node": 42,
+      "magnitude": 0.15,
+      "detail": ""
+    },
+    {
+      "step": 36,
+      "kind": "damage",
+      "node": 4,
+      "magnitude": 0.21633076640000004,
+      "detail": "correlated"
+    },
+    {
+      "step": 36,
+      "kind": "damage",
+      "node": 5,
+      "magnitude": 0.20739439999999998,
+      "detail": "correlated"
+    },
+    {
+      "step": 36,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 36,
+      "kind": "adaptation_applied",
+      "node": 18,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 37,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.20912960000000003,
+      "detail": "correlated"
+    },
+    {
+      "step": 37,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.2073296,
+      "detail": "correlated"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 5,
+      "magnitude": 0.15,
+      "detail": "due=38"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.15,
+      "detail": "due=38"
+    },
+    {
+      "step": 37,
+      "kind": "adaptation_scheduled",
+      "node": 49,
+      "magnitude": 0.15,
+      "detail": "due=38"
+    },
+    {
+      "step": 38,
+      "kind": "damage",
+      "node": 32,
+      "magnitude": 0.2110349809040878,
+      "detail": "correlated"
+    },
+    {
+      "step": 38,
+      "kind": "damage",
+      "node": 49,
+      "magnitude": 0.20713526555141654,
+      "detail": "correlated"
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.15,
+      "detail": "due=39"
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 5,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 41,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 38,
+      "kind": "adaptation_applied",
+      "node": 49,
+      "magnitude": 0.14999999999999997,
+      "detail": ""
+    },
+    {
+      "step": 39,
+      "kind": "damage",
+      "node": 7,
+      "magnitude": 0.22455226220566607,
+      "detail": "correlated"
+    },
+    {
+      "step": 39,
+      "kind": "damage",
+      "node": 8,
+      "magnitude": 0.21419609736884657,
+      "detail": "correlated"
+    },
+    {
+      "step": 39,
+      "kind": "adaptation_scheduled",
+      "node": 0,
+      "magnitude": 0.15,
+      "detail": "due=40"
+    },
+    {
+      "step": 39,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.15,
+      "detail": "due=40"
+    },
+    {
+      "step": 39,
+      "kind": "adaptation_scheduled",
+      "node": 33,
+      "magnitude": 0.15,
+      "detail": "due=40"
+    },
+    {
+      "step": 39,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 3,
+      "magnitude": 0.2110939328,
+      "detail": "correlated"
+    },
+    {
+      "step": 40,
+      "kind": "damage",
+      "node": 2,
+      "magnitude": 0.21659346560000003,
+      "detail": "correlated"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_scheduled",
+      "node": 32,
+      "magnitude": 0.15,
+      "detail": "due=41"
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_applied",
+      "node": 0,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_applied",
+      "node": 29,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 40,
+      "kind": "adaptation_applied",
+      "node": 33,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 41,
+      "kind": "damage",
+      "node": 36,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 41,
+      "kind": "damage",
+      "node": 37,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 0,
+      "magnitude": 0.15,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 8,
+      "magnitude": 0.15,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 10,
+      "magnitude": 0.15,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 18,
+      "magnitude": 0.15,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_scheduled",
+      "node": 40,
+      "magnitude": 0.15,
+      "detail": "due=42"
+    },
+    {
+      "step": 41,
+      "kind": "adaptation_applied",
+      "node": 32,
+      "magnitude": 0.1182349809040878,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "damage",
+      "node": 41,
+      "magnitude": 0.23060000000000003,
+      "detail": "correlated"
+    },
+    {
+      "step": 42,
+      "kind": "damage",
+      "node": 42,
+      "magnitude": 0.15,
+      "detail": "correlated"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.15,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 26,
+      "magnitude": 0.15,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 37,
+      "magnitude": 0.15,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_scheduled",
+      "node": 41,
+      "magnitude": 0.15,
+      "detail": "due=43"
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 0,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 8,
+      "magnitude": 0.15,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 10,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 18,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 42,
+      "kind": "adaptation_applied",
+      "node": 40,
+      "magnitude": 0.05359999999999998,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "damage",
+      "node": 45,
+      "magnitude": 0.20720000000000005,
+      "detail": "correlated"
+    },
+    {
+      "step": 43,
+      "kind": "damage",
+      "node": 46,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.15,
+      "detail": "due=44"
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_scheduled",
+      "node": 28,
+      "magnitude": 0.15,
+      "detail": "due=44"
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 26,
+      "magnitude": 0.10719999999999996,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 37,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 43,
+      "kind": "adaptation_applied",
+      "node": 41,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 44,
+      "kind": "damage",
+      "node": 30,
+      "magnitude": 0.2168337322496,
+      "detail": "correlated"
+    },
+    {
+      "step": 44,
+      "kind": "damage",
+      "node": 29,
+      "magnitude": 0.20857575014113283,
+      "detail": "correlated"
+    },
+    {
+      "step": 44,
+      "kind": "adaptation_scheduled",
+      "node": 14,
+      "magnitude": 0.15,
+      "detail": "due=45"
+    },
+    {
+      "step": 44,
+      "kind": "adaptation_scheduled",
+      "node": 29,
+      "magnitude": 0.15,
+      "detail": "due=45"
+    },
+    {
+      "step": 44,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 44,
+      "kind": "adaptation_applied",
+      "node": 28,
+      "magnitude": 0.14999999999999997,
+      "detail": ""
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 48,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 45,
+      "kind": "damage",
+      "node": 39,
+      "magnitude": 0.20654592523196946,
+      "detail": "correlated"
+    },
+    {
+      "step": 45,
+      "kind": "adaptation_scheduled",
+      "node": 37,
+      "magnitude": 0.15,
+      "detail": "due=46"
+    },
+    {
+      "step": 45,
+      "kind": "adaptation_applied",
+      "node": 14,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 45,
+      "kind": "adaptation_applied",
+      "node": 29,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 46,
+      "kind": "damage",
+      "node": 22,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 46,
+      "kind": "damage",
+      "node": 16,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.15,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_scheduled",
+      "node": 8,
+      "magnitude": 0.15,
+      "detail": "due=47"
+    },
+    {
+      "step": 46,
+      "kind": "adaptation_applied",
+      "node": 37,
+      "magnitude": 0.04999999999999993,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "damage",
+      "node": 1,
+      "magnitude": 0.20181717912437125,
+      "detail": "correlated"
+    },
+    {
+      "step": 47,
+      "kind": "damage",
+      "node": 10,
+      "magnitude": 0.20716583042773618,
+      "detail": "correlated"
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_scheduled",
+      "node": 2,
+      "magnitude": 0.15,
+      "detail": "due=48"
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 47,
+      "kind": "adaptation_applied",
+      "node": 8,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 48,
+      "kind": "damage",
+      "node": 35,
+      "magnitude": 0.21016362521169918,
+      "detail": "correlated"
+    },
+    {
+      "step": 48,
+      "kind": "damage",
+      "node": 28,
+      "magnitude": 0.2063141530848936,
+      "detail": "correlated"
+    },
+    {
+      "step": 48,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.15,
+      "detail": "due=49"
+    },
+    {
+      "step": 48,
+      "kind": "adaptation_scheduled",
+      "node": 46,
+      "magnitude": 0.15,
+      "detail": "due=49"
+    },
+    {
+      "step": 48,
+      "kind": "adaptation_applied",
+      "node": 2,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 49,
+      "kind": "damage",
+      "node": 24,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 49,
+      "kind": "damage",
+      "node": 19,
+      "magnitude": 0.19999999999999996,
+      "detail": "correlated"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 3,
+      "magnitude": 0.15,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 17,
+      "magnitude": 0.15,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_scheduled",
+      "node": 33,
+      "magnitude": 0.15,
+      "detail": "due=50"
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_applied",
+      "node": 17,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    },
+    {
+      "step": 49,
+      "kind": "adaptation_applied",
+      "node": 46,
+      "magnitude": 0.15000000000000002,
+      "detail": ""
+    }
+  ]
+}

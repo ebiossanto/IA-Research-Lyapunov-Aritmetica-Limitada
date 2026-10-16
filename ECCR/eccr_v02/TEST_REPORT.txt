@@ -1,0 +1,10 @@
+test_determinism (test_eccr.T.test_determinism) ... ok
+test_margin_sum (test_eccr.T.test_margin_sum) ... ok
+test_mc (test_eccr.T.test_mc) ... ok
+test_penalties (test_eccr.T.test_penalties) ... ok
+test_reserves_rewarded (test_eccr.T.test_reserves_rewarded) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+OK
